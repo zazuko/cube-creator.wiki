@@ -1,13 +1,23 @@
 Documentation
 
-* Kontext
-  * Gesamtprojekt
-  * Was ist ein Cube?
-* CSV Vorbereitung
-  * Basic Check
+* Context
+  * Project Overview
+  * What is a Cube?
+
+* CSV Preparation
+  * Basic Requirements
+    * CSV Formal Integrity (Correct encoding, Syntax)  (utf-8 .. csvlint.io / )
+      * Excel Export Details?
+    * 
   * Missing Values
-  * Mehrsprachigkeit
-* Cube Definition
-* Manuelle Validation im Cube-Creator
-* Publishing and Check
-* Glossar (z.B. identifier)
+  * Multilinguality
+  * Enhanced Requirements
+
+* Cube Mapping
+  * (tutorial Dani)
+
+* Manual Validation in Cube Preview
+
+* Publishing and End-Check
+
+* Glossary (z.B. identifier)
