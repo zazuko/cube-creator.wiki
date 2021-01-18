@@ -31,6 +31,8 @@ Documentation
     * if no identifier is available use best the english name as identifier
   * how to add units?
 
+(coffee break)
+
 * (2) Meta Data and Manual Validation in Cube Preview
   * Add the metadata
     * Cube
@@ -43,6 +45,7 @@ Documentation
 
 * (3) Publishing and End-Check
   * click on publish to make the cube public
+    * only the last "transformation" gets published
   * check in visualize.admin.ch if cube is available
 
 * Glossary (z.B. identifier)
