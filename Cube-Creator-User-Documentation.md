@@ -20,4 +20,3 @@ Documentation
 * [[Glossary]] (z.B. identifier)
 
 * [[Technical Addendum]]
-  * SPARQL Queries to check the cube
