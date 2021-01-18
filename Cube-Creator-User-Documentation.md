@@ -1,10 +1,10 @@
 Documentation
 
-* Context
+* [[Context]]
   * Project Overview
   * What is a Cube?
 
-* CSV Preparation
+* [[CSV Preparation]]
   * Basic Requirements
     * CSV Formal Integrity (Correct encoding, Syntax)  (utf-8 .. csvlint.io / )
       * Excel Export Details?
@@ -20,7 +20,7 @@ Documentation
     * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly.
     * metadata can be added in all languages in the tool
 
-* (1) Cube Mapping
+* [[(1) Cube Mapping]]
   * (tutorial Dani)
   * scale of measures
 
@@ -33,7 +33,7 @@ Documentation
 
 (coffee break)
 
-* (2) Meta Data and Manual Validation in Cube Preview
+* [[(2) Meta Data and Manual Validation in Cube Preview]]
   * Add the metadata
     * Cube
     * Dimensions
@@ -43,9 +43,12 @@ Documentation
     * all languages
     * check for scale-of-measures
 
-* (3) Publishing and End-Check
+* [[(3) Publishing and Final Check]]
   * click on publish to make the cube public
     * only the last "transformation" gets published
   * check in visualize.admin.ch if cube is available
 
-* Glossary (z.B. identifier)
+* [[Glossary]] (z.B. identifier)
+
+* [[Technical Addendum]]
+  * SPARQL Queries to check the cube
