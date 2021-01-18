@@ -1,9 +1,8 @@
-  * (tutorial Dani)
-  * scale of measures
-
-  * properties? which ones to use?
-    * schema:name for external
-  * dimensions:
-    * if a value can be translated we need a new table (identifient)
-    * if no identifier is available use best the english name as identifier
-  * how to add units?
+* Add the metadata
+  * Cube
+  * Dimensions
+    * scale-of-measurement
+* check the cube
+  * check if cube is complete (all data was converted)
+  * all languages
+  * check for scale-of-measures
