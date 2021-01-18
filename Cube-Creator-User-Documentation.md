@@ -1,8 +1,7 @@
 Documentation
 
 * [[Context]]
-  * Project Overview
-  * What is a Cube?
+
 
 * [[CSV Preparation]]
   * Basic Requirements
