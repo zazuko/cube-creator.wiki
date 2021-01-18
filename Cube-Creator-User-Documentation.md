@@ -3,7 +3,7 @@ Documentation
 * [[Context]]
 
 
-* [[CSV Preparation]] (michael)
+* [[CSV Preparation]] michael
 
 
 * [[(1) Cube Mapping]]
