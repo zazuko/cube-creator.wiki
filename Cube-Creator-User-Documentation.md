@@ -4,20 +4,7 @@ Documentation
 
 
 * [[CSV Preparation]]
-  * Basic Requirements
-    * CSV Formal Integrity (Correct encoding, Syntax)  (utf-8 .. csvlint.io / )
-      * Excel Export Details?
-    * Datatypes
-      * Dateformat (only ISO https://en.wikipedia.org/wiki/ISO_8601#Dates)
-      * Decimal Point is a Point, thousands operators not support
-      * Coordinates (need to be WGS84)
-  * Missing Values
-    * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
-    * need to be an empty field (no special string or similar allowed)
-    * non symmetric (e.g. missing values starting from 2010 for only one station)
-  * Multilinguality
-    * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly.
-    * metadata can be added in all languages in the tool
+
 
 * [[(1) Cube Mapping]]
   * (tutorial Dani)
