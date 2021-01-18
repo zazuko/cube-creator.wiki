@@ -1,0 +1,1 @@
+  * SPARQL Queries to check the cube
