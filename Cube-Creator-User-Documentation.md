@@ -9,8 +9,6 @@ Documentation
 * [[(1) Cube Mapping]]
 
 
-(coffee break)
-
 * [[(2) Meta Data and Manual Validation in Cube Preview]]
 
 
