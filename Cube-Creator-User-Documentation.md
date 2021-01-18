@@ -8,7 +8,9 @@ Documentation
   * Basic Requirements
     * CSV Formal Integrity (Correct encoding, Syntax)  (utf-8 .. csvlint.io / )
       * Excel Export Details?
-    * 
+    * Datatypes
+      * Dateformat (only ISO https://en.wikipedia.org/wiki/ISO_8601#Dates)
+      * Decimal Point is a Point, thousands operators not supo
   * Missing Values
   * Multilinguality
   * Enhanced Requirements
