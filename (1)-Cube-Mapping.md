@@ -13,3 +13,6 @@ Please be aware of thew fact that by default columns are mapped as (non-dimensio
   * if a value can be translated we need a new table (identifient)
   * if no identifier is available use best the english name as identifier
 ## how to add units?
+
+## Open questions
+- When only one string value is available, and it should be used for the 4 languages, do we have to define 4 fields with the same column and a different language tag, or can we simply add one field with no language tag ? (depending on how this is handled by the Visualization tool)
