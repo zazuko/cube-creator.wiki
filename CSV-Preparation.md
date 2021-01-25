@@ -16,3 +16,6 @@
 # Multilinguality
     * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly.
     * metadata can be added in all languages in the tool
+
+
+[Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx](uploads/0813b76e6326a35e5c59871ac7ed1cd1/Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx)
