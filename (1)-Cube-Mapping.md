@@ -15,6 +15,8 @@ Because some very standard vocabularies define the same kind or properties (rdfs
 ## dimensions:
   * if a value can be translated we need a new table (identifient)
   * if no identifier is available use best the english name as identifier
+  * Dimensions are always displayed as one column using their schema:name for display. So if additional fields are supposed to be available in visualize they will need to be mapped into a separate dimension.
+
 ## how to add units?
 
 ## Open questions
