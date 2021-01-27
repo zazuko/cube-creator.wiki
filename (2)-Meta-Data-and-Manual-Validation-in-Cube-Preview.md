@@ -2,6 +2,8 @@
   * Cube
   * Dimensions
     * scale-of-measurement
+Fabian: column metadata: what should be/should there be a scale of measure for a link to another table ? -> certainly related to what that other table means ?  
+Maybe explain here the use of that scale-of-measure ?  
 
 # Check on correctness of the Cube
   * check if cube is complete (all data was converted)
