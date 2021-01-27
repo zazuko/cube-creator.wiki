@@ -22,4 +22,4 @@
 
 ## Open questions
 Fabian  
-* What are the constraints about columns names (first line of the .csv): space allowed (it seems not) ? accents allowed (French "é" /german "ö") ? 
+* What are the constraints about columns names (first line of the .csv): space allowed (it seems not - there were problems when creating links between tables) ? accents allowed (French "é" /german "ö") ? 
