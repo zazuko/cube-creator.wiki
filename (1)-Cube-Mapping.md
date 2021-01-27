@@ -6,6 +6,17 @@
 
 Please be aware of thew fact that by default columns are mapped as (non-dimensional) literal attributes. If you want to treat a column as a dimension you will need to create a (non-observation-) table from that column and link to it using the "Link to another table" feature. A discussion on how to maybe simplify this process is here: https://github.com/zazuko/cube-creator/issues/441
 
+# 1. CSV Mapping
+
+## Data Types
+
+| Data type | Format |
+| ------ | ------ |
+| boolean | "true" or "false" ("0" and "1" aren't supported by jan-2021) |
+| date | yyyy-mm-dd |
+
+# 2. Cube Designer
+
 ## scale of measures
 ## properties? which ones to use?
   * schema:name for external  
