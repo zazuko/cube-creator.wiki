@@ -19,3 +19,7 @@
 
 
 [Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx](uploads/0813b76e6326a35e5c59871ac7ed1cd1/Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx)
+
+## Open questions
+Fabian  
+* What are the constraints about columns names (first line of the .csv): space allowed (it seems not) ? accents allowed (French "é" /german "ö") ? 
