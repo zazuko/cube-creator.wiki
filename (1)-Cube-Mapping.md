@@ -11,10 +11,10 @@ Please be aware of thew fact that by default columns are mapped as (non-dimensio
 ## Data Types
 
 | Data type | Format | Example |
-| ------ | ------ |
+| ------ | ------ | ------ |
 | boolean | "true" or "false" ("0" and "1" aren't supported by jan-2021) | true |
 | date | YYYY-MM-DD | 1879-04-19 |
-| dateTime | YYYY-MM-DDThh:mm:ss | 1972-06-251T22:30:00 |
+| dateTime | YYYY-MM-DDThh:mm:ss | 1972-06-25T22:30:00 |
 
 # 2. Cube Designer
 
