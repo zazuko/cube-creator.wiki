@@ -28,8 +28,11 @@ Please be aware of thew fact that by default columns are mapped as (non-dimensio
 ## scale of measures
 ## properties? which ones to use?
   * schema:name for external  
-Fabian: We certainly have to clarify which very common property to use for labels, descriptions, identifiers, etc.  To avoid having a mix of rdfs:label vs schema.name for instance in different datasets.  
-Because some very standard vocabularies define the same kind or properties (rdfs, schema.org, dublin core)
+Fabian: We certainly have to clarify which very common property to use for labels, descriptions, identifiers, etc.  To avoid having a mix of rdfs:label vs schema.name for instance in different datasets.  Because some very standard vocabularies define the same kind or properties (rdfs, schema.org, dublin core).
+
+Michael: For the nominal concepts in the Cube (e.g. Schadstoffe) It needs to be schema:name. As this is what the cube expects for the "label".
+
+
 
 ## dimensions:
   * if a value can be translated we need a new table (identifient)
