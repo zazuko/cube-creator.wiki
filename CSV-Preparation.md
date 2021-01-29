@@ -8,6 +8,9 @@
       * Dateformat (only ISO https://en.wikipedia.org/wiki/ISO_8601#Dates)
       * Decimal Point is a Point, thousands operators not support
       * Coordinates (need to be WGS84)
+
+# Transformation of Encoding (to Unicode/UTF-8)
+
 # Missing Values
     * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
     * need to be an empty field (no special string or similar allowed)
