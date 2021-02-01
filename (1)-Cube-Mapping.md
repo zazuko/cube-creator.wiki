@@ -12,14 +12,14 @@ Please be aware of thew fact that by default columns are mapped as (non-dimensio
 
 | Data type | Format | Example |
 | ------ | ------ | ------ |
-| [boolean](http://books.xmlschemata.org/relaxng/ch19-77025.html) | "true" or "false" ("0" and "1" aren't supported by jan-2021) | true |
-| [date](http://books.xmlschemata.org/relaxng/ch19-77041.html) | YYYY-MM-DD | 1879-04-19 |
-| [dateTime](http://books.xmlschemata.org/relaxng/ch19-77049.html) | YYYY-MM-DD**T**hh:mm:ss | 1972-06-25T22:30:00 |
-| [decimal](http://books.xmlschemata.org/relaxng/ch19-77057.html) | Decimal separator is `.`, thousands separators are not allowed | 123.456, +1234.456, -.456 |
-| [float](http://books.xmlschemata.org/relaxng/ch19-77095.html) | Decimal separator is `.`, thousands separators are not allowed | 123.456, +1234.456, -1.2344e56, -.45E-6, INF, -INF, and NaN |
-| [int](http://books.xmlschemata.org/relaxng/ch19-77175.html) | thousands separators are not allowed | -2147483648, 0, -0000000000000000000005, or 2147483647 |
-| [string](http://books.xmlschemata.org/relaxng/ch19-77303.html) | separator char must be in `"`, `"` inside quoted strings must be `""` | Müller, "Müller, Hans", "Hans ""Johnny"" Müller" |
-| [time](http://books.xmlschemata.org/relaxng/ch19-77311.html) | hh:mm:ss | 21:32:52, 21:32:52+02:00, 19:32:52Z, 19:32:52+00:00, and 21:32:52.12679 |
+| [boolean](http://books.xmlschemata.org/relaxng/ch19-77025.html) | "true" or "false" ("0" and "1" aren't supported by jan-2021) | `true`, `false` |
+| [date](http://books.xmlschemata.org/relaxng/ch19-77041.html) | YYYY-MM-DD | `1879-04-19` |
+| [dateTime](http://books.xmlschemata.org/relaxng/ch19-77049.html) | YYYY-MM-DD**T**hh:mm:ss | `1972-06-25T22:30:00` |
+| [decimal](http://books.xmlschemata.org/relaxng/ch19-77057.html) | Decimal separator is `.`, thousands separators are not allowed | `123.456`, `+1234.456`, `-.456` |
+| [float](http://books.xmlschemata.org/relaxng/ch19-77095.html) | Decimal separator is `.`, thousands separators are not allowed | `123.456`, `+1234.456`, `-1.2344e56`, `-.45E-6`, `INF`, `-INF` and `NaN` |
+| [int](http://books.xmlschemata.org/relaxng/ch19-77175.html) | thousands separators are not allowed | `-2147483648`, `0`, `-0000000000000000000005` or `2147483647` |
+| [string](http://books.xmlschemata.org/relaxng/ch19-77303.html) | separator char must be in `"`, `"` inside quoted strings must be `""` | `Müller`, `"Müller, Hans"`, `"Hans ""Johnny"" Müller"` |
+| [time](http://books.xmlschemata.org/relaxng/ch19-77311.html) | hh:mm:ss | `21:32:52`, `21:32:52+02:00`, `19:32:52Z`, `19:32:52+00:00` and `21:32:52.12679` |
 
 
 
