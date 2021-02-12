@@ -13,3 +13,7 @@ Documentation
 * [[Glossary]] (z.B. identifier)
 
 * [Technical Addendum](Technical-Addendum)
+
+
+* [Best Practices](Best-Practices)
+
