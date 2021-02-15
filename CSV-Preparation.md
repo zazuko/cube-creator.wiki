@@ -2,11 +2,16 @@
 
 
 # Basic Requirements
-    * CSV Formal Integrity (Correct encoding, Syntax)  (utf-8 .. csvlint.io / )
+
+- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird)
+- Make sure the CSVs are in correct **format** (or use Data Type `string` which is also the default)
+  - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
+  - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
+  - `String`: If the string **contains the seperator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
+  - Float, Decimal: **Decimal character** is `.`, thousands separators are not supported.
+- CSV formal integrity can be checked by http://csvlint.io/ (which has quite some problems with different separator characters though)
+    * tbd
       * Excel Export Details?
-    * Datatypes
-      * Dateformat (only ISO https://en.wikipedia.org/wiki/ISO_8601#Dates)
-      * Decimal Point is a Point, thousands operators not support
       * Coordinates (need to be WGS84)
 
 # Transformation of Encoding (to Unicode/UTF-8)
