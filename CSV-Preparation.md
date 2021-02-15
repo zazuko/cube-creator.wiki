@@ -23,6 +23,19 @@
 
 [Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx](uploads/0813b76e6326a35e5c59871ac7ed1cd1/Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx)
 
+# Replacing a CSV with a new one
+
+Any CSV can be replaced by a new one, if the following conditions are met
+
+- Separator Character remains the same
+- All columns from the old CSV are still present (case sensitive)
+
+In other words, the following changes are allowed
+
+- Additional columns
+- Different order of columns
+- Different row content
+
 ## Open questions
 Fabian  
 * What are the constraints about columns names (first line of the .csv): space allowed (it seems not - there were problems when creating links between tables) ? accents allowed (French "é" /german "ö") ? 
