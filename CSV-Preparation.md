@@ -3,7 +3,7 @@
 
 # Basic Requirements
 
-- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird) [^footnote-utf8]
+- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird). We recommend Notepad on Windows to detect and change encoding [^footnote-utf8].
 - Make sure the CSVs are in correct **format** (or use Data Type `string` which is also the default)
   - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
   - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
@@ -13,8 +13,6 @@
     * tbd
       * Excel Export Details?
       * Coordinates (need to be WGS84)
-
-# Transformation of Encoding (to Unicode/UTF-8)
 
 # Missing Values
     * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
@@ -47,4 +45,4 @@ Fabian
 
 # Footnotes
 
-[^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
+[^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
