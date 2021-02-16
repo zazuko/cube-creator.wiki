@@ -3,7 +3,7 @@
 
 # Basic Requirements
 
-- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird). We recommend Notepad on Windows to detect and change encoding [^footnote-utf8].
+- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird). We recommend Notepad on Windows to detect and change encoding[^footnote-utf8].
 - Make sure the CSVs are in correct **format** (or use Data Type `string` which is also the default)
   - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
   - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
@@ -18,6 +18,10 @@
 
 - Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export[^footnote-excel-delimiter]
   - While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
+- Make sure your dates and times are formatted correctly as the column format fill be used for export
+  - Date format is **yyyy-mm-dd**
+  - Time format is **hh:mm:dd** ()
+  - DateTime format is **yyyy-mm-ddThh:mm:ss**[^footnote-excel-mm]
 
 # Missing Values
     * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
@@ -52,3 +56,4 @@ Fabian
 
 [^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
 [^footnote-excel-delimiter]: How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/
+[^footnote-excel-mm]: Don't ask how Excel tells the difference between "mm" and "mm"
