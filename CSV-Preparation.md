@@ -3,7 +3,7 @@
 
 # Basic Requirements
 
-- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird)
+- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird) [^footnote-utf8]
 - Make sure the CSVs are in correct **format** (or use Data Type `string` which is also the default)
   - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
   - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
@@ -44,3 +44,7 @@ In other words, the following changes are allowed
 ## Open questions
 Fabian  
 * What are the constraints about columns names (first line of the .csv): space allowed (it seems not - there were problems when creating links between tables) ? accents allowed (French "é" /german "ö") ? 
+
+# Footnotes
+
+[^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
