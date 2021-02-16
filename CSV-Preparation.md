@@ -14,6 +14,11 @@
       * Excel Export Details?
       * Coordinates (need to be WGS84)
 
+# Exporting from Excel
+
+- Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export[^footnote-excel-delimiter]
+  - While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
+
 # Missing Values
     * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
     * need to be an empty field (no special string or similar allowed)
@@ -46,3 +51,4 @@ Fabian
 # Footnotes
 
 [^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
+[^footnote-excel-delimiter]: How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/
