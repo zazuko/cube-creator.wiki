@@ -1,5 +1,5 @@
 # Tutorial
-
+Check validity of your CSV with: https://zazuko.com/csv-validate/
 
 # Basic Requirements
 
