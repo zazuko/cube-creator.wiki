@@ -9,7 +9,7 @@ Check validity of your CSV with: https://zazuko.com/csv-validate/
   - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
   - `String`: If the string **contains the seperator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
   - Float, Decimal: **Decimal character** is `.`, thousands separators are not supported.
-- CSV formal integrity can be checked by http://csvlint.io/ (which has quite some problems with different separator characters though)
+- CSV formal integrity can be checked by https://zazuko.com/csv-validate/ (which has quite some problems with different separator characters though)
     * tbd
       * Excel Export Details?
       * Coordinates (need to be WGS84)
