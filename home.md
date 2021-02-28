@@ -1,1 +1,1 @@
-[[Cube Creator User Documentation]]
+[[Documentation]]
