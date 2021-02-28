@@ -7,7 +7,7 @@ Finally once your cube is ready inside the Cube Creator, the last step is to pub
 * If the cube is marked as "Publish to" visualize.admin.ch you can check in visualize.admin.ch if the cube is available.
 * Currently every time a cube gets published, a new full version is pushed to the public database. The old versions still stay available to assure applications using the old versions can stay alive. But only the latest Version is published in the endpoint.
 
-> :warning: ** It is not possible to un-publish any data from the public database. ** Make sure that the published data is of non-sensitive nature.
+> :warning: **It is not possible to un-publish any data from the public database.** Make sure that the published data is of non-sensitive nature.
 
 
 ## Different Publication States (Published / Draft)
