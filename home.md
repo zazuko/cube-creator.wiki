@@ -6,11 +6,11 @@
 
 [CSV Preparation](CSV-Preparation)
 
-[(1) Cube Mapping]((1)-Cube-Mapping)
+[[1. CSV Mapping]]
 
-[(2) Meta Data and Manual Validation in Cube Preview]((2)-Meta-Data-and-Manual-Validation-in-Cube-Preview)
+[[2. Cube Designer]]
 
-[(3) Publishing and Final Check]((3)-Publishing-and-Final-Check)
+[[3. Publication]]
 
 ## Appendix
 
