@@ -1,19 +1,22 @@
-Documentation
+# Documentation
 
-* [[Context]]
+[[Context]]
 
-* [CSV Preparation](CSV-Preparation)
+## Cube Creation
 
-* [(1) Cube Mapping]((1)-Cube-Mapping)
+[CSV Preparation](CSV-Preparation)
 
-* [(2) Meta Data and Manual Validation in Cube Preview]((2)-Meta-Data-and-Manual-Validation-in-Cube-Preview)
+[(1) Cube Mapping]((1)-Cube-Mapping)
 
-* [(3) Publishing and Final Check]((3)-Publishing-and-Final-Check)
+[(2) Meta Data and Manual Validation in Cube Preview]((2)-Meta-Data-and-Manual-Validation-in-Cube-Preview)
 
-* [[Glossary]] (z.B. identifier)
+[(3) Publishing and Final Check]((3)-Publishing-and-Final-Check)
 
-* [Technical Addendum](Technical-Addendum)
+## Appendix
 
+[[Glossary]] (z.B. identifier)
 
-* [Best Practices](Best-Practices)
+[Technical Addendum](Technical-Addendum)
+
+[Best Practices](Best-Practices)
 
