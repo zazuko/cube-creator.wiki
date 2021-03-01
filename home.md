@@ -31,4 +31,5 @@ To be added: A user would expect explanations to understand ...
 * how to link to local dimensions
 * how to link to managed dimensions and how to map those single elements (though this UX might need to be revised)
 * how to publish a "draft" or a "published" version of a cube
-* add maybe a section "Cube project"? Open a Cube Project is the first step ! (Cube identifier : unique within an organization, taken over by opendata.swiss / Organization: who is contacted if an organization needs to be added?)
+
+add a section "Cube project"? Open a Cube Project is the first step ! (Cube identifier : unique within an organization. Each organization defines its own systematic to create unique identifiers for its cubes, Cube id is taken over by opendata.swiss / Organization: who is contacted if an organization needs to be added?)
