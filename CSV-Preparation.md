@@ -53,6 +53,12 @@ Fabian
 * What are the constraints about columns names (first line of the .csv): space allowed (it seems not - there were problems when creating links between tables) ? accents allowed (French "é" /german "ö") ? 
 * Clarify the maximum .csv size, on each environment (int/prod), and what is the way to handle bigger files (we already have bigger files from Thomas Bettler: 70 MB for "Jahrbuch Wald & Holz 2020", 240 MB for "Forestry_E_All_Data_(Normalized).csv")
 
+Veronique : 
+* you should mention that if format requirements are not met, the CSV will still be imported . However, the data type cannot be specified correctly during the mapping. Could you explain the consequences if the data type can't be specified.  Consequences on the use of the data by Visualize?  
+* Boolean data format must be true/false?
+* Missing values : are to be avoid but...it's very common to have missing values in our data. It is therefore important to explain here what happens at the cube level and/or in Visualize in the case of missing values. Should we use the "Default value" field (available under "Edit column mapping") in case of missing values? If yes, please explain how.
+* non symmetric (e.g. missing values starting from 2010 for only one station) : Could you explain how to deal with this case.
+
 # Footnotes
 
 [^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
