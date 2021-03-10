@@ -51,8 +51,8 @@ In other words, the following changes are allowed
 
 ## Open questions
 Fabian  
-* What are the constraints about columns names (first line of the .csv): space allowed (it seems not - there were problems when creating links between tables) ? accents allowed (French "é" /german "ö") ? 
-* Clarify the maximum .csv size, on each environment (int/prod), and what is the way to handle bigger files (we already have bigger files from Thomas Bettler: 70 MB for "Jahrbuch Wald & Holz 2020", 240 MB for "Forestry_E_All_Data_(Normalized).csv")
+* What are the constraints about columns names (first line of the .csv): space allowed (posed problems in former versions, seems ok with 0.1.18) ? accents allowed (French "é" /german "ö") ? 
+* Clarify the maximum .csv size, on each environment (int/prod), should be 256 MB now.  And describe the way to handle larger files (Michael talked about that).  
 
 Veronique : 
 * you should mention that if format requirements are not met, the CSV will still be imported . However, the data type cannot be specified correctly during the mapping. Could you explain the consequences if the data type can't be specified.  Consequences on the use of the data by Visualize?  
