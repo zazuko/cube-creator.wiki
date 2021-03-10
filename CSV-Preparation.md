@@ -4,10 +4,11 @@ Check validity of your CSV with: https://zazuko.com/csv-validate/
 # Basic Requirements
 
 - All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird). We recommend Notepad on Windows to detect and change encoding[^footnote-utf8].
-- Make sure the CSVs are in correct **format** (or use Data Type `string` which is also the default)
+- Make sure the values of a column are in the correct **format** (or use Data Type `string` which is also the default)  
+_Fabian: I would suppress here this "(or use Data Type `string` which is also the default)", as there is no data type set inside the .csv. And I did add some mentions about this on the [CSV Mapping](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#data-types) page under "data types", where things still need to be clarified._  
   - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
   - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
-  - `String`: If the string **contains the seperator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
+  - `String`: If the string **contains the separator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
   - Float, Decimal: **Decimal character** is `.`, thousands separators are not supported.
 - CSV formal integrity can be checked by https://zazuko.com/csv-validate/ (which has quite some problems with different separator characters though)
     * tbd
