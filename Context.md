@@ -18,6 +18,8 @@ This representation of a main table with links to "secondary" tables should be c
 
 This vision can make sens if, compared to the W3C RDF data cube that makes distinctions between 3 different components "dimensions, attributes and measures", Zazuko designed its cube with a much "simpler" concept where those 3 components are now just "dimensions" or just "columns", is it the case ?
 
+The [Mapping as Literal Property vs. Mapping as Dimension](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#mapping-as-literal-property-vs-mapping-as-dimension) makes a distinction between "literal" vs "dimension", which is also not clear to me, all those terms need clarification now.
+
 In the context of the Cube Creator, are "dimensions" and "columns" synonyms ?
 The Cube Creator interface talks about columns, as the "Edit column mapping" formular
 But we still use the term "dimension" for the "Managed dimensions"...
