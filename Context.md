@@ -1,7 +1,7 @@
 # Project Overview
 
 # What is a Cube?
-Fabian: I am no cube specialist, and not statistics specialist, so I would need some help here, but I start with some questions/discussions that seems needed IMHO.
+Fabian: I am no cube specialist, and no statistics specialist either, so I would need some help here, but I start with some questions/discussions that seems needed IMHO.
 The goal would certainly be to describe a Cube as simply as possible, so that "Excel" users will understand the tool, and Statistical experts, who are familiar with complex cubes, would also understand the tool.
 
 I did not find a specific description of what a cube is on [Zazuko's cube page](https://github.com/zazuko/rdf-cube-schema), and the definition given for the [W3C Data Cube](https://www.w3.org/TR/vocab-data-cube/#cubes-model) seems too complex.  
