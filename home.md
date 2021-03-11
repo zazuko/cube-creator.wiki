@@ -6,7 +6,7 @@
 
 [CSV Preparation](CSV-Preparation)
 
-[[New Project / Project settings]]
+[[New Cube Project / Project settings]]
 
 [[1. CSV Mapping]]
 
