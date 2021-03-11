@@ -1,4 +1,4 @@
-Fabian: I propose a new page to describe the very first step: create a new project
+Fabian: I propose a new page to describe the very first step: create a new project.  
 Here we describe the project settings, and also the "Delete project" button.
 
 Questions:
