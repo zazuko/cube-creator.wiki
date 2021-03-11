@@ -12,10 +12,12 @@ _Fabian: I would suppress here this "(or use Data Type `string` which is also th
   - Float, Decimal: **Decimal character** is `.`, thousands separators are not supported.
 - CSV formal integrity can be checked by https://zazuko.com/csv-validate/ (which has quite some problems with different separator characters though)
     * tbd
-      * Excel Export Details?
+      * Excel Export Details? _Seems done here under_
       * Coordinates (need to be WGS84)
 
 # Exporting from Excel
+_I propose to avoid footnotes as much as possible, and to directly write the information where it belongs (in order to avoid too much scrolling when reading)._
+_If we still want footnotes, that currently do not work in this page, we might find information [here](https://stackoverflow.com/questions/25579868/how-to-add-footnotes-to-github-flavoured-markdown/25584585)._
 
 - Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export[^footnote-excel-delimiter]
   - While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
@@ -30,7 +32,7 @@ _Fabian: I would suppress here this "(or use Data Type `string` which is also th
     * non symmetric (e.g. missing values starting from 2010 for only one station)
 
 # Multilinguality
-    * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly.
+    * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly, one language in one column.
     * metadata can be added in all languages in the tool
 
 
