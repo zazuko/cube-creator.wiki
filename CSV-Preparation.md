@@ -31,6 +31,9 @@ _If we still want footnotes, that currently do not work in this page, we might f
     * need to be an empty field (no special string or similar allowed)
     * non symmetric (e.g. missing values starting from 2010 for only one station)
 
+Fabian: is this [remark](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/171) relevant or not:  
+"Default value: how to differentiate a value which is "non available" from a 0 or "" default value ? And how to take this into account when visualizing data, making aggregates (ignore a default value instead of counting it), etc. This is not my domain of expertize about statistics, just rising up the question"
+
 # Multilinguality
     * if a dimension is nominal (names) the 4 languages need to be provided in the csv if necessary to show them correctly, one language in one column.
     * metadata can be added in all languages in the tool
