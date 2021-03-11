@@ -16,11 +16,10 @@ That proposal would reduce the concept of "Cube" (a multi-dimensional representa
 And maybe here we should take into consideration the further coming explanation about "literal" vs "link to another table" situation.  
 This representation of a main table with links to "secondary" tables should be clear for the end-users, as already discussed with Véronique (similar to databases, spreadsheet, etc.).
 
-This vision can make sens if, compared to the W3C RDF data cube that makes distinctions between 3 different components "dimensions, attributes and measures", Zazuko designed its cube with a much "simpler" concept where those 3 components are now just "dimensions" or just "columns", is it the case ?
+This vision can make sens if, compared to the W3C RDF data cube that makes distinctions between 3 different components "dimensions, attributes and measures", Zazuko designed its cube with a much "simpler" concept where those 3 components are now just "dimensions", is it the case ?
+
+My current understanding is that "column" refers to the columns of the CSV files, and "dimension" can be used for each line of an Output table (for both, literal value and link to another table). This understanding does match the wording on the Cube Designer, where each icon is labeled "edit dimension metadata" (for both, literal value and link to another table)
 
 The [Mapping as Literal Property vs. Mapping as Dimension](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#mapping-as-literal-property-vs-mapping-as-dimension) makes a distinction between "literal" vs "dimension", which is also not clear to me (and to Veronique neither, see her comment there), all those terms need clarification now.
 
-In the context of the Cube Creator, are "dimensions" and "columns" synonyms ?
-The Cube Creator interface talks about columns, as the "Edit column mapping" formular (but this columns refers to the column of the CSV)
-And we see the term "dimension" for the "Managed dimensions".
 Was any decision taken about this, is there still a need to go further with the issue [Implement naming concept / consistent wording](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/162)
