@@ -6,6 +6,8 @@
 
 [CSV Preparation](CSV-Preparation)
 
+[[New Project / Project settings]]
+
 [[1. CSV Mapping]]
 
 [[2. Cube Designer]]
