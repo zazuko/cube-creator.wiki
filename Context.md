@@ -23,3 +23,5 @@ My current understanding is that "column" refers to the columns of the CSV files
 The [Mapping as Literal Property vs. Mapping as Dimension](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#mapping-as-literal-property-vs-mapping-as-dimension) makes a distinction between "literal" vs "dimension", which is also not clear to me (and to Veronique neither, see her comment there), all those terms need clarification now.
 
 Was any decision taken about this, is there still a need to go further with the issue [Implement naming concept / consistent wording](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/162)
+
+Question: do we reuse the former [glossary](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/wikis/Glossary) ? if yes, it will need clean-up and clarification (still mentions of "pipeline", "rdf", etc.)
