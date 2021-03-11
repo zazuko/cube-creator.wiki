@@ -21,6 +21,6 @@ This vision can make sens if, compared to the W3C RDF data cube that makes disti
 The [Mapping as Literal Property vs. Mapping as Dimension](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#mapping-as-literal-property-vs-mapping-as-dimension) makes a distinction between "literal" vs "dimension", which is also not clear to me, all those terms need clarification now.
 
 In the context of the Cube Creator, are "dimensions" and "columns" synonyms ?
-The Cube Creator interface talks about columns, as the "Edit column mapping" formular
-But we still use the term "dimension" for the "Managed dimensions"...
+The Cube Creator interface talks about columns, as the "Edit column mapping" formular (but this columns refers to the column of the CSV)
+And we see the term "dimension" for the "Managed dimensions".
 Was any decision taken about this, is there still a need to go further with the issue [Implement naming concept / consistent wording](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/162)
