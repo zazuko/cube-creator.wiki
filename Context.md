@@ -18,7 +18,7 @@ This representation of a main table with links to "secondary" tables should be c
 
 This vision can make sens if, compared to the W3C RDF data cube that makes distinctions between 3 different components "dimensions, attributes and measures", Zazuko designed its cube with a much "simpler" concept where those 3 components are now just "dimensions", is it the case ?
 
-My current understanding is that "column" refers to the columns of the CSV files, and "dimension" can be used for each line of an Output table (for both, literal value and link to another table). This understanding does match the wording on the Cube Designer, where each icon is labeled "edit dimension metadata" (for both, literal value and link to another table)
+My current understanding is that "column" refers to the columns of the CSV files, and "dimension" can be used for each line of an Output table (for both, literal value and link to another table). This understanding does match the wording on the Cube Designer, where each icon is labeled "edit dimension metadata" (for both, literal value and link to another table), and it also matches the current [page for the Cube Designer](https://github.com/zazuko/cube-creator/wiki/2.-Cube-Designer).
 
 The [Mapping as Literal Property vs. Mapping as Dimension](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#mapping-as-literal-property-vs-mapping-as-dimension) makes a distinction between "literal" vs "dimension", which is also not clear to me (and to Veronique neither, see her comment there), all those terms need clarification now.
 
