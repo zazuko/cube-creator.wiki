@@ -54,7 +54,6 @@ In other words, the following changes are allowed
 - Different order of columns
 - Different row content
 
-@Fabian : the function to replace, download, edit, delete a csv is not very visible to the user. I mean the symbol with the three dots ... Could mention here or in the right place where this function is located.
 
 ## Open questions
 Fabian  
