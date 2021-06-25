@@ -2,11 +2,11 @@
 
 # Why should you create Cubes?
 
-A lot of data in organisations is organised in tables with multiple columns. Typically you can think of Excel or CSV tables. This data often has a dimension which describes the time, sometimes other dimensions for classifying the data, in most cases some actual observed values or counts.
+A good amount of data in organisations is maintained in tables with multiple columns. Typically you can think of a multitude of Excel or CSV tables. This data often has a dimension which describes the time, sometimes other dimensions for classifying the data, and in most cases some actual observed values or counts.
 
-Such tables are holding the data in a structured form, but most of the time the information to understand the dimensions and also the metadata enabling us to create use-full visualisations – based this data it is missing.
+Such tables are holding the data in a structured form, but most of the time, the information to understand the columns and also the necessary metadata enabling the creation of use-full representations in charts and visualisations is missing.
 
-With Cube-Creator we allow you as data provider to augment and annotate your data with everything necessary to understand the input data directly inside the dataset and also to visualise your data with tools like visualize.admin.ch .
+With the creation of Cubes you as data provider and domain specialist of the data are able to augment and annotate your data with everything necessary to understand the input data – directly in the to be published dataset. Finally can fully annotated Cubes also be used to visualize your data with tools like https://visualize.admin.ch .
 
 # How can we create Cubes?
 
