@@ -1,6 +1,28 @@
-# Project Overview
+# Cube Creator Context
 
-# What is a Cube?
+# Why should you create Cubes?
+
+A lot of data in organisations is organised in tables with multiple columns. Typically you can think of Excel or CSV tables. This data often has a dimension which describes the time, sometimes other dimensions for classifying the data, in most cases some actual observed values or counts.
+
+Such tables are holding the data in a structured form, but most of the time the information to understand the dimensions and also the metadata enabling us to create use-full visualisations – based this data it is missing.
+
+With Cube-Creator we allow you as data provider to augment and annotate your data with everything necessary to understand the input data directly inside the dataset and also to visualise your data with tools like visualize.admin.ch .
+
+# How can we create Cubes?
+
+With the cube-creator.
+
+# What do you need create a Cubes?
+
+Another way of thinking about this datasets are multi-dimensional cubes.
+
+`image cube`
+
+In the image above we have a cube with 3 dimensions.
+
+What is missing 
+
+
 Fabian: I am no cube specialist, and no statistics specialist either, so I would need some help here, but I start with some questions/discussions that seems needed IMHO.
 The goal would certainly be to describe a Cube as simply as possible, so that "Excel" users will understand the tool, and Statistical experts, who are familiar with complex cubes, would also understand the tool.
 
