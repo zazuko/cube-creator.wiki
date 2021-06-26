@@ -39,7 +39,7 @@ The source of this cube might be provided though following table:
 | 2020  | Zürich     | Winter | 12 °C |
 | 2021  | Zürich     | Winter | 13 °C |
 
-For every combination of this three dimensions we have a value which we normally call an observation. It is possible to have more than three dimensions for which every combination provides an observation. Also is it possible to have multiple observations per combination of dimensions.
+For every combination of this three dimensions we have a value which we call an _observation_. It is possible to have more than three dimensions for which every combination provides an observation. It is also possible to have multiple observations per combination of dimensions.
 
 ## Different Key DimensionsKeyDimension vs. MeasurementDimension vs. InformativeDimensions
 
