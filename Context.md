@@ -20,27 +20,33 @@ Another way of thinking about Cubes are multi-dimensional representations of you
 
 ![](https://raw.githubusercontent.com/zazuko/cube-creator/master/docs/cube.svg)
 
-In the image above we see a cube with 3 dimensions: Year, Location, Average Temperature
+In the image above we see a cube with 3 dimensions: Year, Location and Season. In the cube is for each of this combinations the average temperature reported.
 
-The source of this cube might be provide in the following table form:
+The source of this cube might be provided though following table:
 
-| Year  | Location | Average Temperature |
-| ----- | -------- | ------------------- |
-| 2019  | Bern     | 22 °C |
-| 2020  | Bern     | 23 °C |
-| 2021  | Bern     | 24 °C |
-| 2019  | Zürich     | 21 °C |
-| 2020  | Zürich     | 22 °C |
-| 2021  | Zürich     | 23 °C |
+| Year  | Location | Season | Average Temperature |
+| ----- | -------- | ------ | ------------------- |
+| 2019  | Bern     | Summer | 22 °C |
+| 2020  | Bern     | Summer | 23 °C |
+| 2021  | Bern     | Summer | 24 °C |
+| 2019  | Zürich     | Summer | 21 °C |
+| 2020  | Zürich     | Summer | 22 °C |
+| 2021  | Zürich     | Summer | 23 °C |
+| 2019  | Bern     | Winter | 12 °C |
+| 2020  | Bern     | Winter | 13 °C |
+| 2021  | Bern     | Winter | 14 °C |
+| 2019  | Zürich     | Winter | 11 °C |
+| 2020  | Zürich     | Winter | 12 °C |
+| 2021  | Zürich     | Winter | 13 °C |
 
 For every combination of this three dimensions we have a value which we normally call an observation. It is possible to have more than three dimensions for which every combination provides an observation. Also is it possible to have multiple observations per combination of dimensions.
 
-## Different Key DimensionsKeyDimension vs. MeasurementDimension vs. InformativeDimensions
+## Different Key DimensionsKeyDimension vs. MeasurementDimension vs. InformativeDimensions
 
 
 ## From texts to multilingual concepts
 
-## Mappings to existing concepts 
+## Mappings to existing concepts 
 
 
 Was any decision taken about this, is there still a need to go further with the issue [Implement naming concept / consistent wording](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/162)
