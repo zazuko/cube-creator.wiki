@@ -18,7 +18,7 @@ At a second step in the Cube Creator – the **Cube Designer** – it is possibl
 
 Another way of thinking about Cubes are multi-dimensional representations of your input tables.
 
-`image cube`
+![](https://raw.githubusercontent.com/zazuko/cube-creator/master/docs/cube.svg)
 
 In the image above we see a cube with 3 dimensions: Year, Location, Average Temperature
 
