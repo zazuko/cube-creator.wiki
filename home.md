@@ -1,12 +1,13 @@
 # User Documentation
 
-[[Context]]
+[[Context]] - Goal and requirements of the cube creation.
 
 ## Cube Creation
+To build cubes the cube creator does help to structure and annotate your input data. The following steps in order are necessary to allow your data published.
 
-[CSV Preparation](CSV-Preparation)
+[CSV Preparation](CSV-Preparation) - Preparation of the input Data
 
-[[New Cube Project / Project settings]]
+[[New Cube Project / Project settings]] - 
 
 [[1. CSV Mapping]]
 
