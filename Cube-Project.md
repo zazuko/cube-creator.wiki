@@ -7,3 +7,8 @@ Questions:
 We should inform about this in this documentation and in the GUI as well (for instance in the pop-up displayed when pressing the "delete project" button)
 
 Once the project is created, its settings can be edited on the first tab that shows the name of the project.
+
+
+
+
+add a section "Cube project"? Open a Cube Project is the first step ! (Cube identifier : unique within an organization. Each organization defines its own systematic to create unique identifiers for its cubes, Cube id is taken over by opendata.swiss / Organization: who is contacted if an organization needs to be added?)
