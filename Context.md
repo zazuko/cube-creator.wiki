@@ -41,8 +41,17 @@ The source of this cube might be provided though following table:
 
 For every combination of this three dimensions we have a value which we call an _observation_. It is possible to have more than three dimensions for which every combination provides an observation. It is also possible to have multiple observations per combination of dimensions.
 
-## Different Key DimensionsKeyDimension vs. MeasurementDimension vs. InformativeDimensions
+## Different Types of Dimensions
+A cube needs to have at least two different types of dimensions. The _Key_ Dimension ans the _Measurement_ Dimension.
 
+### Key Dimension
+One or multiple key dimensions together uniquely define an observation. In the example above the key dimensions to identify an observation are `year`, `location` and `season` combined. It is also possible to have only one key dimension to identify an observation, often the point in time the observation was made.
+
+An observation can also be a statistical aggregation. (How many people live in one place in a period of time.) Such an aggregation is often seen in the incoming data for one specific period of time. (E.g. the year 2021, or Q2). It is advised to add a key dimension representing this period even if the incoming data is only valid for one period to start with. 
+
+### Measurement Dimension
+
+The measurement dimension is the actual value of the observation. This is often one, but can be multiple values for one observation. In the example above we have the `Average Temperature`. 
 
 ## From texts to multilingual concepts
 
