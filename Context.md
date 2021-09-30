@@ -51,13 +51,23 @@ An observation can also be a statistical aggregation. (How many people live in o
 
 ### Measurement Dimension
 
-The measurement dimension is the actual value of the observation. This is often one, but can be multiple values for one observation. In the example above we have the `Average Temperature`. 
+The measurement dimension is the actual value of the observation. This is often one, but can be multiple values for one observation. In the example above we have the `Temperature`. Possible would be also if measurement at the same location the `Humidity`.
+
+Every measurement dimension needs to provide one unified unit of measurement. E.g °C in the example above. If your input data has multiple units in one dimension, this is a strong indicator that these are probably multiple dimensions.
+
+Further we also see in the example that we have an `Average Temperature` which indicates the measurement can also already be an aggregate of some sort for the period of time.
+
 
 ## From texts to multilingual concepts
+A dimension itself can have multiple forms (we will introduce it later in details with scale of measures). It might be numerical, e.g. 22,23,24 / 2001,2002 or texts (strings), e.g. _Summer_, _Winter_. Because cubes should be build multilingual, the goal is to move from textual descriptions to concepts, which in turn can have attached multi-lingual textual descriptions.
 
-## Mappings to existing concepts 
+So instead of having a text saying _Summer_. The cube will have concepts which has the labels "Sommer"@de, "Été"@fr, "Estate"@it, "Summer"@en attached. Further can a description other attributes or even links to other concepts be attached to such a concept.
+To build these concepts, we need to have translations as inputs for our cubes ready.
 
+## Mappings to existing concepts (Shared Dimensions)
 
-Was any decision taken about this, is there still a need to go further with the issue [Implement naming concept / consistent wording](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/issues/162)
+Finally we have concepts which are used over and over in many cubes. These concepts can be reused inside your data cubes. 
+  * This allows you to profit from translations and descriptions.
+  * Further the provided data can be connected to other data (cubes) through the common use of the same concepts.
 
-Question: do we reuse the former [glossary](https://gitlab.ldbar.ch/bafu/umweltdatenkiosk-planning/-/wikis/Glossary) ? if yes, it will need clean-up and clarification (still mentions of "pipeline", "rdf", etc.)
+To profit from these effects, a one time mapping from your texts/strings to already defined concepts need to be provided.
