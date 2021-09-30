@@ -7,9 +7,9 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 [CSV Preparation](CSV-Preparation) - Preparation of the input Data
 
-[[New Cube Project / Project settings]] - 
+[[Cube Project]] - Create and Manage your Project on Cube-Creator
 
-[[1. CSV Mapping]]
+[[1. CSV Mapping]] - Map the input data to the Cubes dimensions.
 
 [[2. Cube Designer]]
 
