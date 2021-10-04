@@ -8,26 +8,19 @@ To create a new Cube Project select `New Project` from the main page after login
 
 **Project Name**: Please be specific with your project name to make it easily distinguishable from other projects.
 
-**Organization**: Inform yourself which is the correct organization profile needed for your dataset to publish to the correct data base and namespace.
+**Organization**: Inform yourself (pierre.dumas@bar.admin.ch) which is the correct organization profile needed for your dataset to publish to the correct data base and namespace.
 
 **Cube Identifier**: You need provide a unique name for the cube project, which will internally used as identifier and used inside the published data.
 
 # Change Cube Project Metadata
 
+Once you created the project, or choose it from the project list, you can access the metadata through the gear icon on the top left of the project.
+
+![](uploads/imgs/project_metadata.png)
 
 
 
-Fabian: I propose a new page to describe the very first step: create a new project.  
-Here we describe the project settings, and also the "Delete project" button.
+## Deleting a Cube Project
+Once you delete a Cube Project, the create metadata and the uploaded CSV files are not anymore available.
 
-Questions:
-- In the "New Project" formular, what does the "Start project from" -> "Existing cube" mean, is it a working functionality ?
-- When deleting a project, the published data will stay in the public database right ?
-We should inform about this in this documentation and in the GUI as well (for instance in the pop-up displayed when pressing the "delete project" button)
-
-Once the project is created, its settings can be edited on the first tab that shows the name of the project.
-
-
-
-
-add a section "Cube project"? Open a Cube Project is the first step ! (Cube identifier : unique within an organization. Each organization defines its own systematic to create unique identifiers for its cubes, Cube id is taken over by opendata.swiss / Organization: who is contacted if an organization needs to be added?)
+Please note, that deleting a Cube Project in the Cube Creator does not delete the published cubes. In contrary, it will not be easily possible to unlist or delete a cube create by the Cube Creator once the project is deleted.
