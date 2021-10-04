@@ -8,7 +8,7 @@ To create a new Cube Project select `New Project` from the main page after login
 
 **Project Name**: Please be specific with your project name to make it easily distinguishable from other projects.
 
-**Organization**: Next please inform yourself which is the correct organization profile needed for your dataset to publish to the correct data base and namespace.
+**Organization**: Inform yourself which is the correct organization profile needed for your dataset to publish to the correct data base and namespace.
 
 **Cube Identifier**: You need provide a unique name for the cube project, which will internally used as identifier and used inside the published data.
 
