@@ -61,7 +61,7 @@ Further we also see in the example that we have an `Average Temperature` which i
 ## From texts to multilingual concepts
 A dimension itself can have multiple forms (we will introduce it later in details with scale of measures). It might be numerical, e.g. 22,23,24 / 2001,2002 or texts (strings), e.g. _Summer_, _Winter_. Because cubes should be build multilingual, the goal is to move from textual descriptions to concepts, which in turn can have attached multi-lingual textual descriptions.
 
-So instead of having a text saying _Summer_. The cube will have concepts which has the labels "Sommer"@de, "Été"@fr, "Estate"@it, "Summer"@en attached. Further can a description other attributes or even links to other concepts be attached to such a concept.
+So instead of having a text saying _Summer_. The cube will have concepts which has the labels _Sommer_, _Été_, _Estate_, _Summer_ attached. Further can a description other attributes or even links to other concepts be attached to such a concept.
 To build these concepts, we need to have translations as inputs for our cubes ready.
 
 ## Mappings to existing concepts (Shared Dimensions)
