@@ -1,6 +1,6 @@
 The input data needs to be prepared in valid CSV (Comma separated values) files .
 
-# Basic Requirements (Overall Syntax, Encoding)
+# Basic Requirements
 
 - **UTF8 Encoding**
   
@@ -18,7 +18,7 @@ The input data needs to be prepared in valid CSV (Comma separated values) files 
 
 
 
-# Formats (Syntax on Data)
+# Formats
 It is important to make sure the values of a column are in the correct **format** .
 
 - **Dates and Time**
@@ -27,8 +27,12 @@ It is important to make sure the values of a column are in the correct **format*
   - `Time`: Data must be in [**xsd:time**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (`17:30:00`)
   - `DateTime`: Data must be in [**xsd:datetime**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (example: `2001-01-31T17:30:00`)
 
+- **Geo Coordinates**
+  In general are geo spatial data (shapes, linkes, points) solved by using concepts like municipalities or measurement stations which are provided through shared dimensions. It is only possible to provide coordinates directly with the input data, which needs to be decimal WGS84 coordinates. (E.g. 46.7937, 7.1589). If you have LV95, or LV03 coordinates need to be converted upfront. See [NAVREF](https://www.swisstopo.admin.ch/de/karten-daten-online/calculation-services/navref.html)
 
-- Coordinates (need to be WGS84)
+- **Units**
+  
+  Make sure that the the rows with the input data should not feature any units (e.g. °C or kg) as they are added afterwards explicitly per dimension.
 
 # Exporting from Excel
 _I propose to avoid footnotes as much as possible, and to directly write the information where it belongs (in order to avoid too much scrolling when reading)._
