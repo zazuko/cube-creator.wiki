@@ -14,7 +14,7 @@ The input data needs to be prepared in valid CSV (Comma separated values) files 
 
   The following tool can check the syntactic validity of your CSV: https://zazuko.com/csv-validate/ (This tool works inside your browser and thus might need, depending your machine, some time for bigger CSV files.)
   
-  For a more in depth description of syntactic validity please refer to [RFC4180](https://www.ietf.org/rfc/rfc4180.txt)
+  For a more in depth description of syntactic validity please refer to [RFC4180](https://www.ietf.org/rfc/rfc4180.txt).
 
 
 # Formats
