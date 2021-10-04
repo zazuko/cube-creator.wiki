@@ -30,6 +30,7 @@ It is important to make sure the values of a column are in the correct **format*
   - `Boolean`: Data must be in [**xsd:boolean**](https://www.w3.org/TR/2004/REC-xmlschema-2-20041028/#boolean) format. (example: `true`, `false`)
 
 - **Geo Coordinates**
+  
   In general are geo spatial data (shapes, linkes, points) solved by using concepts like municipalities or measurement stations which are provided through shared dimensions. It is only possible to provide coordinates directly with the input data, which needs to be decimal WGS84 coordinates. (E.g. 46.7937, 7.1589). If you have LV95, or LV03 coordinates need to be converted upfront. See also [NAVREF](https://www.swisstopo.admin.ch/de/karten-daten-online/calculation-services/navref.html).
 
 - **Units**
