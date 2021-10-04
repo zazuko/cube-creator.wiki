@@ -4,8 +4,7 @@ The input data needs to be prepared in valid CSV (Comma separated values) files 
 
 - **UTF8 Encoding**
   
-  All CSVs must be in UTF8 encoding, otherwise special characters will wrongly displayed. On Windows we recommend Notepad  to detect and change encoding[^footnote-utf8].
-
+  All CSVs must be in UTF8 encoding, otherwise special characters will wrongly displayed. On Windows we recommend Notepad to detect and change encoding. (The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.)
 
 - **Syntactic Validity**
   
@@ -81,5 +80,5 @@ Veronique :
 
 # Footnotes
 
-[^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
+
 [^footnote-excel-delimiter]: How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/
