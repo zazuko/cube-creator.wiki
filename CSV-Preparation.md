@@ -24,17 +24,12 @@ It is important to make sure the values of a column are in the correct **format*
 
 - **Dates and Time**
   
-  `Date`: Data must be in [**xsd:date**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (example: `2001-01-31`)
-  `DateTime`: Data must be in **xsd:datetime** format (example: `2001-01-31T17:30:00`)
+  - `Date`: Data must be in [**xsd:date**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (example: `2001-01-31`)
+  - `Time`: Data must be in [**xsd:time**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (`17:30:00`)
+  - `DateTime`: Data must be in [**xsd:datetime**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (example: `2001-01-31T17:30:00`)
 
 
-
-- Make sure your dates and times are formatted correctly as the column format fill be used for export
-  - Date format is **yyyy-mm-dd**
-  - Time format is **hh:mm:dd** ()
-  - DateTime format is **yyyy-mm-ddThh:mm:ss**[^footnote-excel-mm]
-
-      * Coordinates (need to be WGS84)
+- Coordinates (need to be WGS84)
 
 # Exporting from Excel
 _I propose to avoid footnotes as much as possible, and to directly write the information where it belongs (in order to avoid too much scrolling when reading)._
@@ -88,4 +83,3 @@ Veronique :
 
 [^footnote-utf8]: The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.
 [^footnote-excel-delimiter]: How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/
-[^footnote-excel-mm]: Don't ask how Excel tells the difference between "mm" and "mm"
