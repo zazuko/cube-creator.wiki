@@ -52,16 +52,6 @@ The input values which are used as identifiers must be complete and unique for e
 
 # Replacing a CSV with a new one
 
-Any CSV can be replaced by a new one, if the following conditions are met
-
-- Separator Character remains the same
-- All columns from the old CSV are still present (case sensitive)
-
-In other words, the following changes are allowed
-
-- Additional columns
-- Different order of columns
-- Different row content
 
 
 ## Open questions
