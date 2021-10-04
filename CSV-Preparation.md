@@ -35,7 +35,7 @@ It is important to make sure the values of a column are in the correct **format*
 
 - **Units**
   
-  Make sure that the the rows with the input data should not feature any units (e.g. °C or kg) as they are added afterwards explicitly per dimension.
+  Make sure that the the rows with the input data should not feature any units (e.g. °C or kg) as they are added afterwards explicitly as metadata per dimension.
 
 - **Multilingual Texts**
   
