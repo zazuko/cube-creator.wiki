@@ -4,7 +4,7 @@ Every dataset is organised as a Cube Project. One set of input data might need t
 # Create a new Cube Project
 To create a new Cube Project select `New Project` from the main page after login.
 
-![]((uploads/imgs/new_project.png))
+![](uploads/imgs/new_project.png)
 
 **Project Name**: Please be specific with your project name to make it easily distinguishable from other projects.
 
