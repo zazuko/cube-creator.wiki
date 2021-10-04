@@ -52,12 +52,13 @@ The input values which are used as identifiers must be complete and unique for e
 
 # Exporting from Excel
 
+## Delimters
 Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export. (How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/)
 
 While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
 
-
-[Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx](uploads/0813b76e6326a35e5c59871ac7ed1cd1/Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx)
+## Data tranposition
+Depending on the input data it might be necessary to change the format of your input data to be easier read by Cube Creator. See the following explanation (in German) how to move to a flat table: [Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx](uploads/0813b76e6326a35e5c59871ac7ed1cd1/Excel-Anleitung_Umwandlung_einer_Kreuztabelle_in_eine_flache_Tabelle.docx)
 
 
 
