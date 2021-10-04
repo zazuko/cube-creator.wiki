@@ -20,7 +20,7 @@ Once you created the project, or choose it from the project list, you can access
 
 
 
-## Deleting a Cube Project
+## Deleting a Cube Project
 Once you delete a Cube Project, the create metadata and the uploaded CSV files are not anymore available.
 
 Please note, that deleting a Cube Project in the Cube Creator does not delete the published cubes. In contrary, it will not be easily possible to unlist or delete a cube create by the Cube Creator once the project is deleted.
