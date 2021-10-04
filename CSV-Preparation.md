@@ -1,18 +1,39 @@
-# Tutorial
-Check validity of your CSV with: https://zazuko.com/csv-validate/
+The input data needs to be prepared in valid CSV (Comma separated values) files .
 
-# Basic Requirements
+# Basic Requirements (Overall Syntax, Encoding)
 
-- All CSVs must be in **UTF8 encoding** (otherwise special characters woll look weird). We recommend Notepad on Windows to detect and change encoding[^footnote-utf8].
-- Make sure the values of a column are in the correct **format** (or use Data Type `string` which is also the default)  
-_Fabian: I would suppress here this "(or use Data Type `string` which is also the default)", as there is no data type set inside the .csv. And I did add some mentions about this on the [CSV Mapping](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#data-types) page under "data types", where things still need to be clarified._  
-  - `Date`: Data must be in **xs:date** format (example: `2001-01-31`)
-  - `DateTime`: Data must be in **xs:datetime** format (example: `2001-01-31T17:30:00`)
-  - `String`: If the string **contains the separator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
+- **UTF8 Encoding**
+  
+  All CSVs must be in UTF8 encoding, otherwise special characters will wrongly displayed. On Windows we recommend Notepad  to detect and change encoding[^footnote-utf8].
+
+
+- **Syntactic Validity**
+  
+  - **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
   - Float, Decimal: **Decimal character** is `.`, thousands separators are not supported.
-- CSV formal integrity can be checked by https://zazuko.com/csv-validate/ (which has quite some problems with different separator characters though)
-    * tbd
-      * Excel Export Details? _Seems done here under_
+  - If the string **contains the separator** character or quotes then it must be enclosed in **quotes** (`"Hans, Heiri"`). 
+
+  The following tool can check the syntactic validity of your CSV: https://zazuko.com/csv-validate/ (This tool works inside your browser and thus might need, depending your machine, some time for bigger CSV files.)
+  
+  For a more in depth description of syntactic validity please refer to [RFC4180](https://www.ietf.org/rfc/rfc4180.txt)
+
+
+
+# Formats (Syntax on Data)
+It is important to make sure the values of a column are in the correct **format** .
+
+- **Dates and Time**
+  
+  `Date`: Data must be in [**xsd:date**](https://www.w3schools.com/xml/schema_dtypes_date.asp) format (example: `2001-01-31`)
+  `DateTime`: Data must be in **xsd:datetime** format (example: `2001-01-31T17:30:00`)
+
+
+
+- Make sure your dates and times are formatted correctly as the column format fill be used for export
+  - Date format is **yyyy-mm-dd**
+  - Time format is **hh:mm:dd** ()
+  - DateTime format is **yyyy-mm-ddThh:mm:ss**[^footnote-excel-mm]
+
       * Coordinates (need to be WGS84)
 
 # Exporting from Excel
@@ -21,10 +42,7 @@ _If we still want footnotes, that currently do not work in this page, we might f
 
 - Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export[^footnote-excel-delimiter]
   - While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
-- Make sure your dates and times are formatted correctly as the column format fill be used for export
-  - Date format is **yyyy-mm-dd**
-  - Time format is **hh:mm:dd** ()
-  - DateTime format is **yyyy-mm-ddThh:mm:ss**[^footnote-excel-mm]
+
 
 # Missing Values
     * are in general to be avoided (identifiers are a must, cross check with danis tutorial)
