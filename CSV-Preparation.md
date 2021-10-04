@@ -53,7 +53,7 @@ The input values which are used as identifiers must be complete and unique for e
 
 # Exporting from Excel
 
-## Delimters
+## Separator character
 Excel uses your system defaults for CSV export and there is no way you could specify the separator character during export. (How to change the delimiter (on Windows) is described here: https://www.koskila.net/how-to-change-the-delimiter-when-exporting-csv-from-excel/)
 
 While Cube Creator can basically handle different field delimiters the "Replace CSV" feature can't. So you might make sure you've got the right one from the beginning.
