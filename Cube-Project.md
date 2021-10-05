@@ -19,8 +19,13 @@ Once you created the project, or choose it from the project list, you can access
 ![](uploads/imgs/project_metadata.png)
 
 
-
 ## Deleting a Cube Project
 Once you delete a Cube Project, the create metadata and the uploaded CSV files are not anymore available.
 
 Please note, that deleting a Cube Project in the Cube Creator does not delete the published cubes. In contrary, it will not be easily possible to unlist or delete a cube create by the Cube Creator once the project is deleted.
+
+## Exporting a Cube Project
+
+It is possible to export a Cube Project from one Cube Creator instance and import it to the next one. The export only includes the mapping, metadata and links to shared dimensions. The CSV files itself must be uploaded manually again at import time.
+
+Also it is necessary to make sure that the same shared dimensions are available in the new instance.
