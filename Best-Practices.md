@@ -1,3 +1,5 @@
+_**Fabian**_: this Knowledge Graph paragraph should be deleted now, right ?
+
 ## Knowledge Graph
 
 Status: **Draft**
@@ -43,6 +45,11 @@ We try to use the following attributes as often as possible as **target property
 - **schema:identifier** for unique identifier columns
 - **schema:name** (with optional language tag for default display of a table/dimension)
   - Alternative approach: rdfs:label
+
+_**Fabian**_ - I report here some remarks I gave on CSV Mapping as well:  
+- Is there no more "commonly used property" then schema:identifier ? for instance coordinates with wgs:lat/wgs:long (and are those preferable to schema:latitute/schema:longitude)  
+- should there be a list of "pre-loaded" ontologies ? as, to see which ontologies were available, I had to enter each alphabetical letter one by one in the field, and I found: dcterm, qb, rdfs, schema, skos, wgs, xkos
+
 
 Other approaches that have been used in the pilot phase
  
