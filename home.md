@@ -1,3 +1,5 @@
+Fabian remark: it seems that the table of content, that we see on the right of each wiki page (including this one), does list the different pages in a alphabetical order. For instance the "CSV-Preparation" and "Cube Project" come under "3. Publication". How to order them accordingly (or name them accordingly) ? 
+
 # User Documentation
 
 [[Context]] - Goal and requirements of the cube creation.
