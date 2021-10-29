@@ -6,6 +6,10 @@ The input data needs to be prepared in valid CSV (Comma separated values) files 
   
   All CSVs must be in UTF8 encoding, otherwise special characters will wrongly displayed. On Windows we recommend Notepad to detect and change encoding. (The easiest way to tell if it's UTF8 is to open the file in notepad.exe and click "Save as". Whatever encoding is proposed is the actual encoding of your CSV.)
 
+- **No empty lines**  
+Be especially careful to remove empty lines at the bottom of the file.  
+Fabian: I think that the tool would remove one empty line, but not two. Can you confirm Michael ?  
+
 - **Syntactic Validity**
   
   - **Quotes within a string** must be **doubled** (`"Hans ""Johnny"" Müller"`) 
