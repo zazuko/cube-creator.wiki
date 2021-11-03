@@ -25,5 +25,5 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 [Best Practices](Best-Practices) - Hints on special use cases
 
-[Lindas Specifics](Lindas-Specifics) - Specific hints for the Deplpyment for LINDAS and visualize.admin.ch.
+[LINDAS Specifics](LINDAS-Specifics) - Specific hints for the Deplpyment for LINDAS and/or visualize.admin.ch.
 
