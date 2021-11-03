@@ -18,3 +18,5 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     ```
     <cube> schema:workExample <https://ld.admin.ch/application/visualize>
     ```
+
+## opendata.swiss
