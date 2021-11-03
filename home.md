@@ -25,4 +25,5 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 [Best Practices](Best-Practices) - Hints on special use cases
 
+[Lindas/Visualize](lindas specific) - Specific hints for the Deplyoment for lindas and visualize.
 
