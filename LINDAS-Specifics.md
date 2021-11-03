@@ -1,5 +1,5 @@
 ## Lindas
-### BAFU Specific Categories
+### BAFU Specific Categories
 
 
 ## visualize.admin.ch
