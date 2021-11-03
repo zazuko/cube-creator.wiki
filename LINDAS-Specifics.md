@@ -1,5 +1,5 @@
 ## Lindas
-### Opendata.swiss Categories
+### Opendata.swiss Categories
 ### BAFU Specific Categories
 
 
