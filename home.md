@@ -19,11 +19,11 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 ## Appendix
 
-[[Glossary]] - Technical Terms
+[[Glossary]] - Technical Terms.
 
-[Technical Addendum](Technical-Addendum) - Technical details
+[Technical Addendum](Technical-Addendum) - Technical details.
 
-[Best Practices](Best-Practices) - Hints on special use cases
+[Best Practices](Best-Practices) - Hints on special use cases.
 
-[LINDAS Specifics](LINDAS-Specifics) - Specific hints for the Deplpyment for LINDAS and/or visualize.admin.ch.
+[LINDAS Specifics](LINDAS-Specifics) - Specific hints for the Deployment for LINDAS and/or visualize.admin.ch.
 
