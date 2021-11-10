@@ -7,15 +7,15 @@ Fabian remark: it seems that the table of content, that we see on the right of e
 ## Cube Creation
 To build cubes the cube creator does help to structure and annotate your input data. The following steps in order are necessary to allow your data published.
 
-[CSV Preparation](CSV-Preparation) - Preparation of the input Data
+[CSV Preparation](CSV-Preparation) - Preparation of the input Data.
 
-[[Cube Project]] - Create and Manage your Project on Cube-Creator
+[[Cube Project]] - Create and Manage your Project on Cube-Creator.
 
-[[1. CSV Mapping]] - Map the input data to a cube dimensions
+[[1. CSV Mapping]] - Map the input data to a cube dimensions.
 
-[[2. Cube Designer]] - Complete the cube with annotations to understand the data and check for correctness and completeness
+[[2. Cube Designer]] - Complete the cube with semantic annotations and check for correctness and completeness.
 
-[[3. Publication]] - Publish the cube to the public data platform
+[[3. Publication]] - Publish the cube to the public data platform.
 
 ## Appendix
 
