@@ -1,40 +1,12 @@
-_**Fabian**_: this Knowledge Graph paragraph should be deleted now, right ?
+## Example Cubes
 
-## Knowledge Graph
-
-Status: **Draft**
-	
-So far the following examples have been made
-
-- https://environment.ld.admin.ch/foen/bil-p-01/[version]/ (Pierre, Agroscope BIL-P 01)
-   - Observation Table: Identifier template `{ID_Versuch}-{ID_Parzelle}`
-   - Dimension "Serie": Identifier template `Serie/{Serie_Code}`
-   - Dimension "Verfahren": Identifier template `Verfahren/{Verfahren_Code}`
-   - Dimension "Kultur": Identifier template `Kultur/{Kultur_Kurz}`
-   - Dimension "Material": Identifier template `Material/{Material_Code}`
-   - Dimension "Ort": Identifier template `Ort/{Ort_PLZ}`
-- https://environment.ld.admin.ch/foen/bfs-abstimmungsvorlagen-01/[version]/ (Pierre, BFS-Abstimmungsvorlagen-01)
--  https://environment.ld.admin.ch/foen/UDB0028/[version]/ (Dani, case study)
--  https://environment.ld.admin.ch/foen/udb0066/[version]/ (Dani, case study)
--  https://environment.ld.admin.ch/foen/red_lists/[version]/ (Fabian Red List Test 1)
-   - Observation Table: Identifier template `{Year_Issue}/{GROUP_ID}/{Status_CODE}`
-   - Dimension "Status": Identifier template `Status/{CODE_ID}`
-   - Dimension "ArtenGruppe ": Identifier template `ArtenGruppe/{GROUP_ID}`
-   - Dimension "Taxonomy_Taxon": Identifier template `Taxon/{Group_Taxon}`
-   - Dimension "Taxonomy_Class": Identifier template `Taxonomy_Class/{Class}`
-   - Dimension "Taxonomy_Phylum": Identifier template `Taxonomy_Phylum/{Phylum}`
-   - Dimension "Taxonomy_Kingdom": Identifier template `Taxonomy_Kingdom/{Kingdom}`
-
+For published examples see https://lindas.admin.ch/datasets/, with the tag "Cube".
 
 ## Naming Conventions
+- For Target Property (in CSV Mapper)
+  - All minor case.
+  - Use english terms if possible.
 
-Status: **Draft**
-
-- Target Property (CSV Mapper)
-  - All minor case
-  - Use english terms if possible
-- Cube Designer
-  - ???
 
 ### Available Ontologies for completion:
 
