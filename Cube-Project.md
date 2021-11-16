@@ -1,8 +1,12 @@
 Every dataset is organised as a Cube Project. One set of input data might need the creation of multiple Cube Projects to be properly published. All aspects and metadata can be changed for each cube.
 
-
 # Create a new Cube Project
 To create a new Cube Project select `New Project` from the main page after login.
+
+There are currently three methods of starting a new project:
+1. *CSV Files* The most common path is to import your data as CSV files.
+1. *Existing Cube* If there are other systems or your own script directly writing a RDF Cube you can import it from your SPARQL endpoint.
+1. *Exported Project* If you have an exported Project from a Cube Creator instance you can import it here.
 
 ![](uploads/imgs/new_project.png)
 
