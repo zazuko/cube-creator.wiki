@@ -12,7 +12,10 @@ WITH <https://lindas.admin.ch/foen/cube>
 delete {
   ?cube a cube:Cube ;
         cube:observationConstraint ?shape ;
-        cube:observationSet ?set .
+        cube:observationSet ?set ;
+        ?p1 ?metaLevel1 .
+
+  ?metaLevel1 ?p2 ?metaLevel2 .
   
   ?shape ?shapeP ?shapeO .
   ?propertyS ?propertyP ?propertyO .
@@ -24,6 +27,15 @@ WHERE {
   BIND ( <https://environment.ld.admin.ch/cube/identifier/version/> as ?cube )
 
   ?cube a cube:Cube .
+  
+  optional {
+    ?cube ?p1 ?metaLevel1 .
+  }
+  
+  optional {
+    ?metaLevel1 ?p2 ?metaLevel2 .
+    filter (isBlank(?metaLevel1))
+  }
 
   optional {
     # Constraint Shape properties
