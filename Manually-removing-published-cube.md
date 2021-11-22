@@ -29,10 +29,12 @@ WHERE {
   ?cube a cube:Cube .
   
   optional {
+    # Cube's direct metadata
     ?cube ?p1 ?metaLevel1 .
   }
   
   optional {
+    # Second level of metadata in blank nodes
     ?metaLevel1 ?p2 ?metaLevel2 .
     filter (isBlank(?metaLevel1))
   }
