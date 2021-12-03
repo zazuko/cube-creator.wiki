@@ -1,6 +1,7 @@
 
 # SPARQL Queries for specific tasks
 * [SPARQL Queries to remove cube](Manually-removing-published-cube)
+* [SPARQL Queries used in Development](LINDAS-queries)
 * SPARQL Queries to check the cube
 
 # Preloaded Ontologies
