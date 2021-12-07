@@ -13,9 +13,11 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 [[1. CSV Mapping]] - Map the input data to a cube dimensions.
 
-[[2. Cube Designer]] - Complete the cube with semantic annotations and check for correctness and completeness.
+[[2. Transformation]] - Transform the CSV to a Cube.
 
-[[3. Publication]] - Publish the cube to the public data platform.
+[[3. Cube Designer]] - Complete the cube with semantic annotations and check for correctness and completeness.
+
+[[4. Publication]] - Publish the cube to the public data platform.
 
 ## Appendix
 
