@@ -11,12 +11,11 @@ With the creation of Cubes you as data provider and domain specialist of the dat
 The [Cube Creator](https://cube-creator.lindas.admin.ch/) allows us to transform data provided as [clean CSV](CSV-Preparation) into a standardised [RDF Cube](https://cube.link) format. 
 At a second step in the Cube Creator – the **Cube Designer** – it is possible to annotate the Cube with the necessary descriptive and technical metadata. Further is it possible to map common values to known concepts (e.g. Cantons, Municipalities, Companies, Departement) which further augments the data at hand. Finally the Cube Creator allows to manage the publishing of the Cube on [LINDAS](https://lindas.admin.ch) which allows it to be consumed through https://visualize.admin.ch (for end-users) and queried on https://lindas.admin.ch/sparql/ (for developers).
 
-
-# What do you need create a Cube?
+# What do you need to create a Cube?
 
 ## Multiple Dimensions
 
-Another way of thinking about Cubes are multi-dimensional representations of your input tables.
+Another way of thinking about Cubes are multi-dimensional representations of your input tables. (Also compare to https://statistics.gov.scot/help/data_cubes for a in-depth illustration of the data cube concept.)
 
 ![](https://raw.githubusercontent.com/zazuko/cube-creator/master/docs/cube.svg)
 
