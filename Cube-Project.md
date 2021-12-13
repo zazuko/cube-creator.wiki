@@ -22,6 +22,8 @@ Once you created the project, or choose it from the project list, you can access
 
 ![](uploads/imgs/project_metadata.png)
 
+# Actions on a Cube Project
+For detailed information about the different actions and flags, see the [Clarification about flags (Expired) and actions (Unlist, Delete)](../wiki/4.-Publication#clarification-about-flags-expired-and-actions-unlist-delete).  
 
 ## Deleting a Cube Project
 Once you delete a Cube Project, the create metadata and the uploaded CSV files are not anymore available.
