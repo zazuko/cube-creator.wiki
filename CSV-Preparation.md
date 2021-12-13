@@ -8,7 +8,6 @@ The input data needs to be prepared in valid CSV (Comma separated values) files 
 
 - **No empty lines**  
 Be especially careful to remove empty lines at the bottom of the file.  
-Fabian: I think that the tool would remove one empty line, but not two. Can you confirm Michael ?  
 
 - **Syntactic Validity**
   
