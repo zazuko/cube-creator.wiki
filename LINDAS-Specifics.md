@@ -20,3 +20,14 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     ```
 
 ## opendata.swiss
+1. A `schema:creativeWorkStatus` to the cube, possible choices are:
+    
+    ```
+    <cube> schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/creativeWorkStatus/Draft>
+    <cube> schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/creativeWorkStatus/Published>
+    ```
+2. A `schema:workExample` to the cube as follows:
+    
+    ```
+    <cube> schema:workExample <https://ld.admin.ch/application/opendataswiss>
+    ```
