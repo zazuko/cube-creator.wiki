@@ -31,3 +31,4 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     ```
     <cube> schema:workExample <https://ld.admin.ch/application/opendataswiss>
     ```
+3. Per [opendata.swiss Organisation](https://register.ld.admin.ch/opendataswiss/org) a new harvester needs to added to opendata.swiss CKAN.
