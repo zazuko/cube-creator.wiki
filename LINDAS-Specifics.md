@@ -4,6 +4,10 @@
 
 
 ## visualize.admin.ch
+
+### Specifics for GeoShapes in Lindas / geo.ld.admin.ch
+Dimensions with a `meta:dataKind` attached [`schema:GeoShape`](https://zazuko.github.io/rdf-cube-schema/#meta-datakind-temporal-spatial) need a [`geo:hasGeometry`](http://www.opengis.net/ont/geosparql#hasGeometry) per entry attached (e.g. https://ld.admin.ch/dimension/bgdi/biota/productionregions/4), pointing to the corresponding entry (e.g. https://geo.ld.admin.ch/biota/productionregion/geometry/4) on the [Swisstopo Endpoint](https://geo.ld.admin.ch/) reachable per SPARQL on https://geo.ld.admin.ch/query. 
+
 ### Needed attributes that a cube shows up on visualize.admin.ch
 Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#version-history-of-cubes it is necessary to attache to the cube
 
