@@ -11,7 +11,7 @@ The Cube-Creators goal is to provide a tool where the data provider can augment 
 * Certification of Cubes
   * Person in charge can electronically sign the validity of the cube.
 
-## Input / Mapping
+## Input / Mapping
 * Smart recognition of inputs.
   * Try to understand the datatype and/or language of the input fields to pre-select.
 * Ad-Hoc Transformations on CSV Mapping
