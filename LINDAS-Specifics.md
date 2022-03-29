@@ -1,7 +1,9 @@
 ## Lindas
 ### Opendata.swiss Categories
-### BAFU Specific Categories
+The categories defined by [opendata.swiss](https://opendata.swiss/) are reflected with https://register.ld.admin.ch/opendataswiss/category
 
+### BAFU Specific Categories
+BAFU Specific Categories are based on https://register.ld.admin.ch/foen/theme 
 
 ## visualize.admin.ch
 
