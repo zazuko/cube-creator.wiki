@@ -25,7 +25,7 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     <cube> schema:workExample <https://ld.admin.ch/application/visualize>
     ```
 
-## opendata.swiss
+## Needed attributes that a cube shows up on opendata.swiss
 1. A `schema:creativeWorkStatus` to the cube:
     
     ```
