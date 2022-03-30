@@ -14,7 +14,7 @@ The Cube-Creators goal is to provide a tool where the data provider can augment 
 ## Input / Mapping
 * Smart recognition of inputs.
   * Try to understand the datatype and/or language of the input fields to pre-select.
-* Ad-Hoc Transformations on CSV Mapping
+* Ad-Hoc Transformations on CSV Mapping
   * Allow the transformation of other calendar dates to the necessary ISO-Dates.
 
 ## Designer
