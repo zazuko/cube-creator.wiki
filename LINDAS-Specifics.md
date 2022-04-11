@@ -1,4 +1,13 @@
 ## Lindas
+
+### Predicates use for Sorting
+Current usage of predicates on the observations used to propose sorting on in visualize.admin.ch:
+
+* schema:name -> Name / Nom / Name
+* schema:identifier -> Identifikation / identifient / Identifier
+* schema:alternateName -> Abkürzung / abréviation / Abbreviation
+
+
 ### Opendata.swiss Categories
 The categories defined by [opendata.swiss](https://opendata.swiss/de/group/) are reflected and used through https://register.ld.admin.ch/opendataswiss/category
 
