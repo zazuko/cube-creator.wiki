@@ -28,7 +28,7 @@ For detailed information about the different actions and flags, see the [Clarifi
 ## Deleting a Cube Project
 Once you delete a Cube Project, the create metadata and the uploaded CSV files are not anymore available.
 
-Please note, that deleting a Cube Project in the Cube Creator does not delete the published cubes. In contrary, it will not be easily possible to unlist or delete a cube create by the Cube Creator once the project is deleted.
+Please note, that deleting a Cube Project in the Cube Creator does not delete the published cubes. In contrary, it will not be easily possible [to unlist or delete a cube](../wiki/4.-Publication#clarification-about-flags-expired-and-actions-unlist-delete) create by the Cube Creator once the project is deleted.
 
 ## Exporting a Cube Project
 
