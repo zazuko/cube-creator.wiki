@@ -1,5 +1,10 @@
 The input data needs to be prepared in valid CSV (Comma separated values) files .
 
+
+> :warning: **Note** 
+> As by [RFC4180](https://www.ietf.org/rfc/rfc4180.txt) and the name of **Comma** Separated Values, the use of a comma is suggested as delimiter if you have the choice. If your export does only allow other delimiters you have the possibility to also use other delimiters if needed in Cube Creator.
+
+
 # Basic Requirements
 
 - **UTF8 Encoding**
@@ -19,9 +24,6 @@ Be especially careful to remove empty lines at the bottom of the file.
   
   For a more in depth description of syntactic validity please refer to [RFC4180](https://www.ietf.org/rfc/rfc4180.txt).
 
-
-> :warning: **Note** 
-> As by [RFC4180](https://www.ietf.org/rfc/rfc4180.txt) and the name of **Comma** Separated Values, the use of a comma is suggested as delimiter if you have the choice. If your export does only allow other delimiters you have the possibility to also use other delimiters if needed in Cube Creator.
 
 # Formats
 It is important to make sure the values of a column are in the correct **format** . Even if the input format is not correct, the data can be imported to the Cube Creator. Only after the mapping, the correctness of the data type will be validated. In-correct data types will not allow the correct visualisation of your data later on.
