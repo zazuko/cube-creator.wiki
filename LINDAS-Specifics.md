@@ -34,6 +34,13 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     <cube> schema:workExample <https://ld.admin.ch/application/visualize>
     ```
 
+3. A `schema:hasPart` , and type `schema:CreativeWork` to the cube parent:
+    
+   ```
+   <parent> a schema:CreativeWork.
+   <parent> schema:hasPart <cube>.
+   ```
+
 ## Needed attributes that a cube shows up on opendata.swiss
 1. A `schema:creativeWorkStatus` to the cube:
     
