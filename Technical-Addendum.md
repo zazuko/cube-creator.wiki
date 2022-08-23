@@ -18,3 +18,5 @@ To enable faster selection of common properties the following ontologies are pre
  * [xkos](https://prefix.zazuko.com/prefix/xkos)
  * [xsd](https://prefix.zazuko.com/prefix/xsd)
  * [wgs](https://prefix.zazuko.com/prefix/wgs)
+
+# Version of Cube-Creator
