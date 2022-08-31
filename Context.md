@@ -42,7 +42,7 @@ The source of this cube might be provided though following table:
 For every combination of this three dimensions we have a value which we call an _observation_. It is possible to have more than three dimensions for which every combination provides an observation. It is also possible to have multiple observations per combination of dimensions.
 
 ## Different Types of Dimensions
-A cube needs to have at least two different types of dimensions. The _Key_ Dimension ans the _Measurement_ Dimension.
+A cube needs to have at least two different types of dimensions. The _Key_ Dimension and the _Measurement_ Dimension.
 
 ### Key Dimension
 One or multiple key dimensions together uniquely define an observation. In the example above the key dimensions to identify an observation are `year`, `location` and `season` combined. It is also possible to have only one key dimension to identify an observation, often the point in time the observation was made.
