@@ -23,45 +23,31 @@ delete {
   ?set cube:observation ?observationS .
   ?observationS ?observationP ?observationO .
 }
-WHERE {
-  BIND ( <https://environment.ld.admin.ch/cube/identifier/version/> as ?cube )
+WHERE  
+{ 
+    BIND(<https://environment.ld.admin.ch/foen/ubd000501/10> AS ?cube)
+    ?cube  rdf:type  cube:Cube
 
-  ?cube a cube:Cube .
-  
-  optional {
-    # Cube's direct metadata
-    ?cube ?p1 ?metaLevel1 .
-  }
-  
-  optional {
-    # Second level of metadata in blank nodes
-    ?metaLevel1 ?p2 ?metaLevel2 .
-    filter (isBlank(?metaLevel1))
-  }
-
-  optional {
-    # Constraint Shape properties
-    ?cube cube:observationConstraint ?shape .
-
-    ?shape ?shapeP ?shapeO .
-  }
-  
-  optional
-  {
-    # Property Shape properties need to be queried deep to get RDF Lists
-    ?cube cube:observationConstraint/sh:property ?property .
-
-    ?property (<>|!<>)* ?propertyS .
-    ?propertyS ?propertyP ?propertyO .
-  }
-  
-  optional
-  {
-    # Actual observation data
-    ?cube cube:observationSet ?set .
-
-    ?set cube:observation ?observationS .
-    ?observationS ?observationP ?observationO .
-  }
+      { ?cube  ?p1  ?metaLevel1
+        OPTIONAL
+          { ?metaLevel1  ?p2  ?metaLevel2
+            FILTER isBlank(?metaLevel1)
+          }
+      }
+    UNION
+      { ?cube   cube:observationConstraint  ?shape .
+        ?shape  ?shapeP               ?shapeO
+      }
+    UNION
+      { ?cube cube:observationConstraint/sh:property ?property .
+        ?property (<>|!<>)* ?propertyS .
+        ?propertyS  ?propertyP  ?propertyO
+      }
+    UNION
+      { ?cube     cube:observationSet  ?set .
+        ?set      cube:observation     ?observationS .
+        ?observationS
+                  ?observationP        ?observationO
+      }
 }
 ```
