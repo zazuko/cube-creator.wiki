@@ -5,8 +5,8 @@ The query below can be used to remove a cube, its metadata and observations.
 
 ```sparql
 PREFIX cube: <https://cube.link/>
-prefix sh: <http://www.w3.org/ns/shacl#>
-prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
 WITH <https://lindas.admin.ch/foen/cube>
 delete {
