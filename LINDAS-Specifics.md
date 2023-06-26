@@ -45,7 +45,7 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
 1. A `schema:creativeWorkStatus` to the cube:
     
     ```
-    <cube> schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/creativeWorkStatus/Published>
+    <cube> schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Published>
     ```
 2. A `schema:workExample` to the cube as follows:
     
