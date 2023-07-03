@@ -54,10 +54,18 @@ Based on https://github.com/zazuko/rdf-cube-schema-viz/blob/master/README.md#ver
     ```
 3. Per [opendata.swiss Organisation](https://register.ld.admin.ch/opendataswiss/org) a new harvester needs to added to opendata.swiss CKAN.
 
-## Expiration of old versions by newer ones
-Upon publication of new versions the legacy version feature an additional property to inform the above Tools of its expiration.
-    ```
-    <cube> schema:expires ?dateTimeOfUpdate
-    ```
+## Expiration of old cubes by newer ones
 
-To filter for the latest cube version a SPARQL query may include `FILTER( NOT EXISTS { ?cube schema:expires ?ex . } )`
+Upon publication of a new version of a cube the legacy versions feature an additional property to inform the above Tools of its expiration.
+
+```
+<cube> schema:expires ?dateTimeOfUpdate
+```
+To filter for the *latest published version of a cube* a SPARQL query typically includes
+
+```
+<parent> schema:hasPart ?cube .
+?cube a cube:Cube .
+?cube schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Published> .
+FILTER( NOT EXISTS { ?cube schema:expires ?ex . } )
+```
