@@ -69,3 +69,16 @@ To filter for the *latest published version of a cube* a SPARQL query typically 
 ?cube schema:creativeWorkStatus <https://ld.admin.ch/vocabulary/CreativeWorkStatus/Published> .
 FILTER( NOT EXISTS { ?cube schema:expires ?ex . } )
 ```
+
+## Publishing profile for new organizations
+
+An organization may request its publishing profile for cube creator by opening an [issue](https://github.com/zazuko/cube-creator/issues) and providing the following information:
+
+- _A short identifier_. For example, existing ones include `fch` and `sfa`. The identifier will be used in namespaces hence the [guidelines](https://lindas.admin.ch/governance/URI-templates/) allow only lowercase letters.
+
+- _A label in multiple languages_. The required languages are English, German, French and Italian.
+
+- _The subject_. One of the [theme-based subdomains](https://lindas.admin.ch/governance/namespaces/#content-theme-based-subdomains) of `ld.admin.ch`.
+
+- _The organization IRI_. It will be used as the default value in cubes for the property `cube:observedBy`. It may be an [office](https://ld.admin.ch/office) or some other organization above or below in the hierarchy.
+
