@@ -82,3 +82,4 @@ An organization may request its publishing profile for cube creator by opening a
 
 - _The organization IRI_. It will be used as the default value in cubes for the property `cube:observedBy`. It may be an [office](https://ld.admin.ch/office) or some other organization above or below in the hierarchy.
 
+A separate registration process is needed to publish cubes also on [opendata.swiss](https://handbook.opendata.swiss/de/index.html).
