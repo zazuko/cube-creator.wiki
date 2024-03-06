@@ -74,12 +74,23 @@ FILTER( NOT EXISTS { ?cube schema:expires ?ex . } )
 
 An organization may request its publishing profile for cube creator by opening an [issue](https://github.com/zazuko/cube-creator/issues) and providing the following information:
 
-- _A short identifier_. The identifier should be the English abbreviation of the organization. For example, existing ones include `fch` and `sfa`. The identifier will be used in namespaces hence the [guidelines](https://lindas.admin.ch/governance/URI-templates/) allow only lowercase letters.
+- _A short identifier_. The identifier should be the English abbreviation of the organization. It will be used in namespaces hence the [guidelines](https://lindas.admin.ch/governance/URI-templates/) allow only lowercase letters.
 
 - _A label in multiple languages_. The required languages are English, German, French and Italian.
 
 - _The subject_. One of the [theme-based subdomains](https://lindas.admin.ch/governance/namespaces/#content-theme-based-subdomains) of `ld.admin.ch`.
 
 - _The organization IRI_. It will be used as the default value in cubes for the property `cube:observedBy`. It may be an [office](https://ld.admin.ch/office) or some other organization above or below in the hierarchy.
+
+As an example, the following is the data for the Federal Administration Training Centre:
+
+- _identifier:_ fact
+- _label en:_ Federal Administration Training Centre
+- _label de:_ Ausbildungszentrum der Bundesverwaltung
+- _label fr:_ Centre de formation de l'administration fédérale
+- _label it:_ Centro di formazione dell'Amministrazione federale
+- _subject:_ education.ld.admin.ch
+- _IRI:_ https://ld.admin.ch/office/V.1.4
+
 
 A separate registration process is needed to publish cubes also on [opendata.swiss](https://handbook.opendata.swiss/de/index.html).
