@@ -74,7 +74,7 @@ FILTER( NOT EXISTS { ?cube schema:expires ?ex . } )
 
 An organization may request its publishing profile for cube creator by opening an [issue](https://github.com/zazuko/cube-creator/issues) and providing the following information:
 
-- _A short identifier_. For example, existing ones include `fch` and `sfa`. The identifier will be used in namespaces hence the [guidelines](https://lindas.admin.ch/governance/URI-templates/) allow only lowercase letters.
+- _A short identifier_. The identifier should be the English abbreviation of the organization. For example, existing ones include `fch` and `sfa`. The identifier will be used in namespaces hence the [guidelines](https://lindas.admin.ch/governance/URI-templates/) allow only lowercase letters.
 
 - _A label in multiple languages_. The required languages are English, German, French and Italian.
 
