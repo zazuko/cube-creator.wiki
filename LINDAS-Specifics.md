@@ -84,7 +84,7 @@ An organization may request its publishing profile for cube creator by opening a
 
 As an example, the following is the data for the Federal Administration Training Centre:
 
-- _identifier:_ fact
+- _identifier:_ fatc
 - _label en:_ Federal Administration Training Centre
 - _label de:_ Ausbildungszentrum der Bundesverwaltung
 - _label fr:_ Centre de formation de l'administration fédérale
