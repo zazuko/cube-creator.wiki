@@ -3,7 +3,7 @@ For published examples see https://lindas.admin.ch/datasets/ with the tag "Cube"
 
 ## Naming Conventions
 - For Target Property (in CSV Mapper)
-  - All minor case.
+  - lowerCamelCase (see [here](https://lindas.admin.ch/governance/URI-templates/#content-guidelines-for-the-uri-slug)).
   - Use english terms if possible.
 
 ## Data with municipalities, cantons and countries
