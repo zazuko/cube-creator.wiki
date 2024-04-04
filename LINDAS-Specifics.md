@@ -7,6 +7,7 @@ Current usage of predicates on the observations used to propose sorting on in vi
 * schema:identifier -> Identifikation / identifient / Identifier
 * schema:alternateName -> Abkürzung / abréviation / Abbreviation
 
+To specify the order of values in a dimension one can use schema:order. For example to specify which value in an ordinal scale is lower than another. Example in [Cube-Creator](https://int.cube-creator.lindas.admin.ch/app/cube-projects/cube-project!!28-finanzielle-situation-der-schweizer-online-medienangebote-kbwzndeywpl/csv-mapping) (EIAM access required) and on [LINDAS](https://s.zazuko.com/3detWe1)
 
 ### Opendata.swiss Categories
 The categories defined by [opendata.swiss](https://opendata.swiss/de/group/) are reflected and used through https://register.ld.admin.ch/opendataswiss/category
