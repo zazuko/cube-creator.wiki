@@ -1,0 +1,36 @@
+## Shared Dimensions
+
+Similar to the [concept tables](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#concept-table) Shared Dimensions are already existing concepts which can be used to describe data cubes (i.e. [Cantons](https://ld.admin.ch/dimension/canton))
+
+### Creating a Shared Dimension
+![Create Shared Dimension 1](https://github.com/zazuko/cube-creator/assets/111350367/dc0b50b5-b792-4f15-abd3-c7706f667903)
+![Create Shared Dimension 2](https://github.com/zazuko/cube-creator/assets/111350367/961e0afc-e547-4805-b118-bea43c949c06)
+
+Under the tab `Shared Dimensions` a new one can be created. There are currently two ways of starting a new Shared Dimension via Cube Creator: 
+1. Define the Shared Dimension manually from scratch
+2. Import a `.trig File` from a exported dimension
+
+**Dimension name:** The Shared Dimension needs a name which should be specific to the concept it represents
+**Dimension identifier:** You need provide a unique name for the Shared Dimension, which will internally used as identifier and used inside the published data.
+
+### Adding or Changing Dimension Metadata
+By pressing the :pen: icon next to the dimension title the metadata of the Shared Dimension can be accessed. The fields have descriptions to give you hints on the content. Mind that you can also open other Shared Dimensions to compare if you are unsure about the usage of the fields.
+
+**Valid from / to:**
+Under the tab `Dimension` you can find these two options which let you define a time frame of validity for the Shared Dimension. Especially the `valid to` option is crucial for marking now invalid Shared Dimensinos as *deprecated*
+
+**Term Properties:**
+Under the tab `Term Properties` you can define one or more predicates which will be used in relation to the objects in your Shared Dimension.
+*Name:* Will be displayed when choosing relations in the Shared Dimension.
+*Required:* Check this if the predicate is required for each of the entries in the Shared Dimension
+*Allow Multiple:* Check this if this predicate can be used multiple time for the same entry
+*Value type*: There are three different value types
+*1.* Literal: Relationship is a specific data type (i.e. 'integer')
+*2.* Shared Term: Relationship is to another Shared Dimension or within itself
+*3.* Lang String: Relationship is based on a language
+
+### Adding Terms to a Dimension
+
+By pressing the `+ Add term` button, the menu will open. Each new term needs a *Name* which will be displayed in the given languages and an *Identifier* * that will be added to the URI and need to be unique for each new term. On the contrary the *Identifiers* are the indices used in a dataset for the term (i.e. the identifier '1' is commonly used for the canton Zurich).
+
+Under the tab `Dynamic Properties` the relationship of the term via the previously defined predicates can be determined. If there are multiple predicates via term properties defined they will all show up in this menu.
