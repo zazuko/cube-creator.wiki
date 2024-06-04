@@ -3,12 +3,11 @@
 Similar to the [concept tables](https://github.com/zazuko/cube-creator/wiki/1.-CSV-Mapping#concept-table) Shared Dimensions are already existing concepts which can be used to describe data cubes (i.e. [Cantons](https://ld.admin.ch/dimension/canton))
 
 ### Creating a Shared Dimension
-![Create Shared Dimension 1](https://github.com/zazuko/cube-creator/assets/111350367/dc0b50b5-b792-4f15-abd3-c7706f667903)
-![Create Shared Dimension 2](https://github.com/zazuko/cube-creator/assets/111350367/961e0afc-e547-4805-b118-bea43c949c06)
-
 Under the tab `Shared Dimensions` a new one can be created. There are currently two ways of starting a new Shared Dimension via Cube Creator: 
 1. Define the Shared Dimension manually from scratch
 2. Import a `.trig File` from a exported dimension
+
+![Create Shared Dimension 1](https://github.com/zazuko/cube-creator/assets/111350367/dc0b50b5-b792-4f15-abd3-c7706f667903)
 
 **Dimension name:** The Shared Dimension needs a name which should be specific to the concept it represents
 **Dimension identifier:** You need provide a unique name for the Shared Dimension, which will internally used as identifier and used inside the published data.
@@ -28,6 +27,8 @@ Under the tab `Term Properties` you can define one or more predicates which will
 *1.* Literal: Relationship is a specific data type (i.e. 'integer')
 *2.* Shared Term: Relationship is to another Shared Dimension or within itself
 *3.* Lang String: Relationship is based on a language
+
+![Create Shared Dimension 2](https://github.com/zazuko/cube-creator/assets/111350367/961e0afc-e547-4805-b118-bea43c949c06)
 
 ### Adding Terms to a Dimension
 
