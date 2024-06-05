@@ -33,5 +33,6 @@ Under the tab `Term Properties` you can define one or more predicates which will
 ### Adding Terms to a Dimension
 
 By pressing the `+ Add term` button, the menu will open. Each new term needs a *Name* which will be displayed in the given languages and an *Identifier* * that will be added to the URI and need to be unique for each new term. On the contrary the *Identifiers* are the indices used in a dataset for the term (i.e. the identifier '1' is commonly used for the canton Zurich).
+![Shared Dimensions Add Term](https://github.com/zazuko/cube-creator/assets/111350367/b29af207-6081-41b0-907f-3a10f5077571)
 
 Under the tab `Dynamic Properties` the relationship of the term via the previously defined predicates can be determined. If there are multiple predicates via term properties defined they will all show up in this menu.
