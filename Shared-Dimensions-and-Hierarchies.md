@@ -36,3 +36,17 @@ By pressing the `+ Add term` button, the menu will open. Each new term needs a *
 ![Shared Dimensions Add Term](https://github.com/zazuko/cube-creator/assets/111350367/b29af207-6081-41b0-907f-3a10f5077571)
 
 Under the tab `Dynamic Properties` the relationship of the term via the previously defined predicates can be determined. If there are multiple predicates via term properties defined they will all show up in this menu.
+
+### Creating a Hierarchy
+
+To start a new Hierarchy press the `+ Create hierarchy` button and the menu will open.
+![Create Hierarchy](https://github.com/zazuko/cube-creator/assets/111350367/618f0d80-dd90-43e6-bc80-8d90f538b14d)
+
+*Name*: Will define the name of the hierarchy and will be displayed in the list of hierarchies
+*Root dimension*: From which Shared Dimension a hierarchy will be formed
+*Root*: Which is entry in the chosen Shared Dimension the starting point / top of the hierarchy
+
+**Levels:**
+Define the Levels of the hierarchy.
+*Type*: Choose in the drop down the predicate needed and also defined in the Shared Dimension
+*Property*: Choose the direction of the predicate. The level of the hierarchy needs to connect to the parent. Inverse is needed if the property directs from the lower level up.
