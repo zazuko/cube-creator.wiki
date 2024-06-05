@@ -37,6 +37,12 @@ By pressing the `+ Add term` button, the menu will open. Each new term needs a *
 
 Under the tab `Dynamic Properties` the relationship of the term via the previously defined predicates can be determined. If there are multiple predicates via term properties defined they will all show up in this menu.
 
+### Create Connected Shared Dimensions
+
+Shared dimensions can use terms defined in other Shared Dimensions and combine them with their own relationships.
+To do this in the menu `Term properties` the corresponting relationships with each of the shared dimensions need to be defined (i.e. in this [example](https://int.cube-creator.lindas.admin.ch/app/shared-dimensions/dimension!!noga_employees_forest_01/edit) there are two properties. One within itself and the other to another Shared Dimension). 
+Defining and adding the [Dynamic Properties](https://github.com/zazuko/cube-creator/wiki/Shared-Dimensions-and-Hierarchies#adding-terms-to-a-dimension) works just as describe above.
+
 ## Hierarchies
 ### Creating a Hierarchy
 
