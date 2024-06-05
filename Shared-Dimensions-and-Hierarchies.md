@@ -37,6 +37,7 @@ By pressing the `+ Add term` button, the menu will open. Each new term needs a *
 
 Under the tab `Dynamic Properties` the relationship of the term via the previously defined predicates can be determined. If there are multiple predicates via term properties defined they will all show up in this menu.
 
+## Hierarchies
 ### Creating a Hierarchy
 
 To start a new Hierarchy press the `+ Create hierarchy` button and the menu will open.
