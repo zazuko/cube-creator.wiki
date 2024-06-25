@@ -3,15 +3,15 @@
 [[Context]] - Goal and requirements of the cube creation.
 
 ## Cube Creation
-To build cubes the cube creator does help to structure and annotate your input data. The following steps in order are necessary to allow your data published.
+To build cubes the Cube Creator does help to structure and annotate your input data. The following steps are necessary to allow your data to be published.
 
-[CSV Preparation](CSV-Preparation) - Preparation of the input Data.
+[CSV Preparation](CSV-Preparation) - Preparation of the input data.
 
-[[Cube Project]] - Create and Manage your Project on Cube-Creator.
+[[Cube Project]] - Create and manage your project on Cube Creator.
 
-[[1. CSV Mapping]] - Map the input data to a cube dimensions.
+[[1. CSV Mapping]] - Map the input data to cube dimensions.
 
-[[2. Transformation]] - Transform the CSV to a Cube.
+[[2. Transformation]] - Transform the CSV to a cube.
 
 [[3. Cube Designer]] - Complete the cube with semantic annotations and check for correctness and completeness.
 
@@ -19,7 +19,7 @@ To build cubes the cube creator does help to structure and annotate your input d
 
 ## Appendix
 
-[[Glossary]] - Technical Terms.
+[[Glossary]] - Terms used throughout the Cube Creator.
 
 [Technical Addendum](Technical-Addendum) - Technical details.
 
