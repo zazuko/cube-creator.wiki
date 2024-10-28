@@ -95,3 +95,26 @@ As an example, the following is the data for the Federal Administration Training
 
 
 A separate registration process is needed to publish cubes also on [opendata.swiss](https://handbook.opendata.swiss/de/index.html).
+
+
+## Visualize Grafics directly in opendata.swiss
+
+Opendata.swiss displays resources with the prefix "visualize.admin.ch" as an iframe. This means that when a dcat:Distribution has the prefix "visualize.admin.ch" in its dct:title, the accessURL is displayed as an iFrame. See:
+
+<https://visualize.admin.ch/en/browse?previous=%7B%22includeDrafts%22%3Afalse%7D&dataset=https%3A%2F%2Fenvironment.ld.admin.ch%2Ffoen%2Fnfi%2Fnfi_C-90%2Fcube%2F2024-1&dataSource=Prod> a dcat:Distribution ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dct:issued "2023-06-22T05:27:53+00:00"^^xsd:dateTime ;
+    dct:license <http://dcat-ap.ch/vocabulary/licenses/terms_by> ;
+    dct:rights <http://dcat-ap.ch/vocabulary/licenses/terms_by> ;
+    dct:title ["visualize.admin.ch"@de](mailto:%22visualize.admin.ch%22@de),
+        ["visualize.admin.ch"@en](mailto:%22visualize.admin.ch%22@en),
+        ["visualize.admin.ch"@fr](mailto:%22visualize.admin.ch%22@fr),
+        ["visualize.admin.ch"@it](mailto:%22visualize.admin.ch%22@it) ;
+    dcat:accessURL <https://visualize.admin.ch/en/browse?previous=%7B%22includeDrafts%22%3Afalse%7D&dataset=https%3A%2F%2Fenvironment.ld.admin.ch%2Ffoen%2Fnfi%2Fnfi_C-90%2Fcube%2F2024-1&dataSource=Prod> ;
+    dcat:mediaType <http://www.iana.org/assignments/media-types/text/html> 
+
+To my knowledge, this resource is automatically added when I activate the publication on opendata.swiss in LINDAS.
+Alternatively, I can manually create a publication in the CKAN backend and add a corresponding resource. The relevant fields are "Title" and "Access URL".
+
+![image](https://github.com/user-attachments/assets/a6d834ed-c5f1-4ae9-a27a-1247a8dafbe6)
+
