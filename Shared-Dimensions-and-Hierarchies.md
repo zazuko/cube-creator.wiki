@@ -44,16 +44,27 @@ To do this in the menu `Term properties` the corresponting relationships with ea
 Defining and adding the [Dynamic Properties](https://github.com/zazuko/cube-creator/wiki/Shared-Dimensions-and-Hierarchies#adding-terms-to-a-dimension) works just as describe above.
 
 ## Hierarchies
+A Hierarchy is actually a `description` of a hierarchy that is based on existing links between terms of a same Shared Dimension or from one Shared Dimension to another (linking cantons to municipalities for example).
+
 ### Creating a Hierarchy
 
-To start a new Hierarchy press the `+ Create hierarchy` button and the menu will open.
-![Create Hierarchy](https://github.com/zazuko/cube-creator/assets/111350367/618f0d80-dd90-43e6-bc80-8d90f538b14d)
+To start a new Hierarchy press the `+ Create hierarchy` button and the menu will open.  
+![image](https://github.com/user-attachments/assets/80cdbbae-9472-4680-98c8-a070ff870eab)  
 
-*Name*: Will define the name of the hierarchy and will be displayed in the list of hierarchies
-*Root dimension*: From which Shared Dimension a hierarchy will be formed
-*Root*: Which is entry in the chosen Shared Dimension the starting point / top of the hierarchy
+The top of the window allows to define:  
+*Name*: Will define the name of the hierarchy and will be displayed in the list of hierarchies  
+*Root dimension*: From which Shared Dimension a hierarchy will be formed  
+*Root*: Which term in the chosen Shared Dimension is the starting point / top of the hierarchy. A hierarchy typically starts from an "All" root node, but if the hierarchy does not have a single root node, but many, they can be added one by one.  
 
-**Levels:**
-Define the Levels of the hierarchy.
-*Type*: Choose in the drop down the predicate needed and also defined in the Shared Dimension
-*Property*: Choose the direction of the predicate. The level of the hierarchy needs to connect to the parent. Inverse is needed if the property directs from the lower level up.
+Then the levels of the hierarchy must be defined:  
+![image](https://github.com/user-attachments/assets/a8269808-4bc0-440d-a52c-0785cbda930e)
+
+You have to define each level of the hierarchy, to the depths of the deeper "leaf" of that tree.  
+*Type*: This is an optional value, to choose a specific Class for the terms of that level.  
+*Property*: This is the important and mandatory value, by choosing in the drop down the predicate that link the terms in the the Shared Dimension. This must be set according to the existing property that links the terms, and its direction.  
+The existing links are typically described with `skos:broader/skos:narrower`, or for locations [schema:containsPlace](https://schema.org/containsPlace)/[containedInPlace](https://schema.org/containedInPlace).  
+As a hierarchy is defined from the parent to the children, check the `Inverse` box if the Shared Dimenson defines the links from the children to the parents. Typically, `skos:narrower` and `schema:containsPlace` are from parent to children (do not check `Inverse`), `skos:broader` and `schema:containedInPlace` are from children to parent and need the `Inverse` check.
+
+Here is an example of an existing hierarchy, with the root node "All organisms":  
+
+![image](https://github.com/user-attachments/assets/bb3e1f25-9581-4511-8474-a6a3d9ce1641)
