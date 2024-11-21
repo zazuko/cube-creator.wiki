@@ -68,3 +68,5 @@ As a hierarchy is defined from the parent to the children, check the `Inverse` b
 Here is an example of an existing hierarchy, with the root node "All organisms":  
 
 ![image](https://github.com/user-attachments/assets/bb3e1f25-9581-4511-8474-a6a3d9ce1641)
+
+The published hierarchies are then at disposal for the cubes edition: when [linking a dimension to a shared dimension](../wiki/3.-Cube-Designer#linking-to-shared-dimensions) in the Cube Designer, the hierarchy can also be added.
