@@ -44,7 +44,9 @@ To do this in the menu `Term properties` the corresponting relationships with ea
 Defining and adding the [Dynamic Properties](https://github.com/zazuko/cube-creator/wiki/Shared-Dimensions-and-Hierarchies#adding-terms-to-a-dimension) works just as describe above.
 
 ## Hierarchies
-A Hierarchy is actually a `description` of a hierarchy that is based on existing links between terms of a same Shared Dimension or from one Shared Dimension to another (linking cantons to municipalities for example).
+A Hierarchy is actually a `description` or `template` of a hierarchy that is based on existing links between terms of a same Shared Dimension or from one Shared Dimension to another (linking cantons to municipalities for example).
+
+The published hierarchies are then at disposal for the cubes edition: when [linking a dimension to a shared dimension](../wiki/3.-Cube-Designer#linking-to-shared-dimensions) in the Cube Designer, the hierarchy can also be added, and this will be a copy of an existing hierarchy description/template. This is a mandatory step if tools like Visualize must be aware of the hierarchy existing in a Shared Dimension.
 
 ### Creating a Hierarchy
 
@@ -68,5 +70,3 @@ As a hierarchy is defined from the parent to the children, check the `Inverse` b
 Here is an example of an existing hierarchy, with the root node "All organisms":  
 
 ![image](https://github.com/user-attachments/assets/bb3e1f25-9581-4511-8474-a6a3d9ce1641)
-
-The published hierarchies are then at disposal for the cubes edition: when [linking a dimension to a shared dimension](../wiki/3.-Cube-Designer#linking-to-shared-dimensions) in the Cube Designer, the hierarchy can also be added.
