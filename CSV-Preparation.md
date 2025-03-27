@@ -24,6 +24,9 @@ Be especially careful to remove empty lines at the bottom of the file.
   
   For a more in depth description of syntactic validity please refer to [RFC4180](https://www.ietf.org/rfc/rfc4180.txt).
 
+- **No Umlaute in title of .csv**
+Don't use "ä", "ö" etc in the title of the csv you want to upload. In the content of the csv it is no problem.
+
 
 # Formats
 It is important to make sure the values of a column are in the correct **format** . Even if the input format is not correct, the data can be imported to the Cube Creator. Only after the mapping, the correctness of the data type will be validated. In-correct data types will not allow the correct visualisation of your data later on.
